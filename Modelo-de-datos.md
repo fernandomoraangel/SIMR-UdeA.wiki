@@ -13,6 +13,17 @@ Es un identificador de una segunda obra y su relación con la actual. Sus campo 
 Categoría que reúne obras musicales que comparten diversos criterios de afinidad en términos estructurales, de función social o de contexto o denominación por parte de un grupo social determinado
 #### Materia
 Áreas o campos del conocimiento dentro de los cuales se inscribe o podría relacionarse el recurso.
+### Actor
+#### Nombre
+El nombre constituye un nombre de pila o es un nombre que consiste en palabras, iniciales, letras, etc. que tiene un formato en orden directo.
+#### Apellidos
+El nombre corresponde a un apellido simple o compuesto con formato en orden invertido; o a un nombre simple sin nombres de pila, que se sabe es usado como apellido.
+#### AsientoLigado
+Es un identificador de un segundo recurso y su relación con el recurso actual
+#### NombreDeReunión
+Nombre de un conjunto de actores reunidos para un evento determinado
+#### DescriptorLibre
+Categoría que agrupa un conjunto de elementos específicos no clasificables en términos de los demás descriptores de la base de datos
 #### MedioSonoro
 Tipo de agrupación, instrumento o Instrumentos musicales (cantidad) que caracterizan el recurso (aplica únicamente a recursos de carácter musical).
 #### SistemaSonoro
