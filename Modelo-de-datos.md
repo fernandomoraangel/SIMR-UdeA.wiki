@@ -10,4 +10,26 @@ Indicación que precisa si una determinada obra contiene o no otras obras y cuá
 #### Asiento ligado
 Es un identificador de una segunda obra y su relación con la actual. Sus campo son: dirección (A-B: de la obra actual a la registrada como asiento ligado, B-A o bi-direccional); Fuente (Nombre del actor que proporciona la información necesaria para establecer la relación)
 #### GéneroForma
-
+Categoría que reúne obras musicales que comparten diversos criterios de afinidad en términos estructurales, de función social o de contexto o denominación por parte de un grupo social determinado
+#### Materia
+Áreas o campos del conocimiento dentro de los cuales se inscribe o podría relacionarse el recurso.
+#### MedioSonoro
+Tipo de agrupación, instrumento o Instrumentos musicales (cantidad) que caracterizan el recurso (aplica únicamente a recursos de carácter musical).
+#### SistemaSonoro
+Conjunto de elementos correlacionados que definen la estructura musical en relación con un aspecto específico (aplica únicamente a recursos de carácter musical). Por ejemplo: Sistemas de afinación (temperado, no temperado, afinación justa); sistema de organización melódico-armónica-contrapuntística (tonal, modal, interválica libre, serial, politonal, polimodal); Sistemas rítmicos (polirítmia, heterorítmia, libre, independiente, en compases-compas-); polimétrico, heterométrico.
+#### Idioma
+Sistema o sistemas lingüisticos en los que está construido el recurso. Puede referirse a familia lingüistica, idioma o dialecto. Por lo tanto no coincide totalmente con el estándar ISO 639-1.
+#### Actor
+Sujeto(s) que interviene en el evento relacionado con la obra Incluye las menciones de responsabilidad pero no se limita a ellas.
+#### DenominaciónRegional
+Nombre con el cual un grupo social determinado identifica la obra.
+#### GéneroFormaNoMusical
+Categorías que reúnen obras que comparten diversos criterios de afinidad en términos estructurales, de función social o de contexto y se aplican a obras no musicales o a asuntos no musicales de obras musicales.
+#### AnotaciónCartográficoTemporal
+Descripción del origen, localización y ámbito de vigencia de una obra en términos cartográficos (geográfico, socio-cultural)  y cronológicos
+#### DescriptorLibre
+Categoría que agrupa un conjunto de elementos específicos no clasificables en términos de los demás descriptores de la base de datos
+#### ProyectosAsociados
+Proyectos de investigación asociados a la obra
+#### EnlacesyArchivos
+URLs de recursos relacionados con la obra.
