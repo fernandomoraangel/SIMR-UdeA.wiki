@@ -44,3 +44,24 @@ Categoría que agrupa un conjunto de elementos específicos no clasificables en 
 Proyectos de investigación asociados a la obra
 #### EnlacesyArchivos
 URLs de recursos relacionados con la obra.
+### Actor
+#### Nombre
+El nombre constituye un nombre de pila o es un nombre que consiste en palabras, iniciales, letras, etc. que tiene un formato en orden directo.
+#### Apellidos
+El nombre corresponde a un apellido simple o compuesto con formato en orden invertido; o a un nombre simple sin nombres de pila, que se sabe es usado como apellido.
+#### AsientoLigado
+Es un identificador de un segundo recurso y su relación con el recurso actual
+#### NombreDeReunión
+Nombre de un conjunto de actores reunidos para un evento determinado
+#### DescriptorLibre
+Categoría que agrupa un conjunto de elementos específicos no clasificables en términos de los demás descriptores de la base de datos
+#### AnotacionesCartograficoTemporales
+Fecha o rango de fechas (año, mes, día) asociados a la obra por distintas razones (composición, grabación, copyright).
+#### EnlacesYArchivos
+URLs de recursos relacionados con el actor
+#### NombreCorporativo
+El nombre de una entidad corporativa o de la primera entidad subordinada cuando hay alguna presente; el nombre de una jurisdicción bajo la cual se asientan: una entidad corporativa, la sección de una ciudad o el título de una obra; o el nombre de una jurisdicción que corresponde también a una entidad eclesiástica.
+#### contenedor
+Actores que forman parte de una reunión
+
+
