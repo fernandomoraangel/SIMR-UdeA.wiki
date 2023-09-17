@@ -82,6 +82,20 @@ Indicación que precisa si un determinado recurso contiene o no otros recursos
 Datos técnicos relacionados con el origen del recurso.
 #### tipo
 Descripción de la categoría a la que pertenece el recurso
+#### AnotacionesCartograficoTemporales
+Descripción del origen, localización y ámbito de vigencia del recurso en términos cartográficos (geográfico, socio-cultural)  y cronológicos
+#### materia
+Áreas o campos del conocimiento dentro de los cuales se inscribe o podría relacionarse el recurso.
+#### Idiomas
+Sistema o sistemas lingüísticos en los que está construido el recurso. Puede referirse a familia lingüistica, idioma o dialecto. Por lo tanto no coincide totalmente con el estándar ISO 639-1.
+#### descripciónTécnica
+Identificación de  parámetros tecnológicos asociados al recurso.
+#### materialAcompañante
+Recurso que hace parte integral y depende del recurso en referencia.
+#### mencionDeSerie
+Título de una colección a la cual pertenece el recurso
+
+
 
 
 
