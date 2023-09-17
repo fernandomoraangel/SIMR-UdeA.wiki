@@ -13,6 +13,12 @@ Es un identificador de una segunda obra y su relación con la actual. Sus campo 
 Categoría que reúne obras musicales que comparten diversos criterios de afinidad en términos estructurales, de función social o de contexto o denominación por parte de un grupo social determinado
 #### Materia
 Áreas o campos del conocimiento dentro de los cuales se inscribe o podría relacionarse el recurso.
+#### proyectosAsociados
+Proyectos de investigación asociados al recurso
+#### descriptorLibre
+Categoría que agrupa un conjunto de elementos específicos no clasificables en términos de los demás descriptores de la base de datos
+#### enlacesYArchivos
+URLs de recursos relacionados con el recurso
 ### Actor
 #### Nombre
 El nombre constituye un nombre de pila o es un nombre que consiste en palabras, iniciales, letras, etc. que tiene un formato en orden directo.
@@ -94,8 +100,181 @@ Identificación de  parámetros tecnológicos asociados al recurso.
 Recurso que hace parte integral y depende del recurso en referencia.
 #### mencionDeSerie
 Título de una colección a la cual pertenece el recurso
-
-
-
-
+#### proyectosAsociados
+Proyectos de investigación asociados al recurso
+#### descriptorLibre
+Categoría que agrupa un conjunto de elementos específicos no clasificables en términos de los demás descriptores de la base de datos
+#### enlacesYArchivos
+URLs de recursos relacionados con el recurso
+### Ejemplar
+#### recurso
+Elemento tangible que hace parte de la colección y que puede o no contener otros recursos.
+#### idEjemplar
+Número que identifica unívocamente un ejemplar correspondiente a un recurso determinado
+#### disponibilidad
+Palabra o frase que describe si el ejemplar se encuentra dispuesto para su uso y en caso contrario, en dónde se encuentra.
+#### fondo
+Conjunto orgánico de documentos reunidos en un proceso natural que han sido generados o recibidos por una persona física o jurídica, pública o privada, a lo largo de su existencia y en el ejercicio de las actividades y las funciones que le son propias
+#### coleccion
+Es el conjunto de documentos reunidos según criterios subjetivos (un tema determinado) y que por lo tanto, no conserva una estructura orgánica ni responde al principio de procedencia
+#### procedencia
+Es el conjunto de documentos reunidos según criterios subjetivos (un tema determinado) y que por lo tanto, no conserva una estructura orgánica ni responde al principio de procedencia
+#### estado
+Descripción del momento del ciclo de vida y propiedades fìsicas actuales de un ejemplar.
+### proyecto
+#### nombreProyecto
+Nombre que identifica unívocamente el proyecto de investigación.
+#### estadoProyecto
+Momento actual del ciclo de vida del proyecto.
+#### actoresProyecto
+Actores relacionados con el proyecto, definidos con su rol dentro del mismo y las fechas en las que se da esa relación
+#### fechasProyecto
+Fechas relacionadas con el desarrollo o el objeto del proyecto.
+#### descriptoresLibres
+Categoría que agrupa un conjunto de elementos específicos no clasificables en términos de los demás descriptores de la base de datos
+#### enlacesYArchivos
+URLs de recursos relacionados con el proyecto
+### fondo
+#### nombreDelFondo
+Nombre que identifica unívocamente el fondo documental y que fue asignado en el momento de su constitución
+#### fechaCreacionFondo
+Fecha en la cual se constituye, formalmente, el fondo documental
+#### tipoFondo
+Categoría que describe o agrupa el tipo de elementos principales presentes en el fondo documental
+#### propiedadComodato
+Descripción concisa del tipo de relación de posesión que se tiene sobre el fondo documental y documentos que respaldan esa relación
+### coleccion
+#### nombreColeccion
+Nombre que identifica unívocamente la colección documental y que fue asignado en el momento de su constitución
+#### fechaColeccion
+Fecha en la cual se constituye, formalmente, la colección documental
+#### tipoColeccion
+Categoría que describe o agrupa el tipo de elementos principales presentes en la colección documental
+#### propiedadComodatoColeccion
+Descripción concisa del tipo de relación de posesión que se tiene sobre el fondo documental y documentos que respaldan esa relación
+### instrumento
+#### NombreInstrumento
+Denominación comúnmente utilizada para designar el instrumento musical
+#### clasificacionInstrumento
+Sistema de clasificación de instrumentos musicales creado por Erich Moritz von Hornbostel y Curt Sachs.
+#### nombresAlternativos
+Otras denominaciones del instrumento asociadas a determinado contexto sociocultural.
+#### proyectosAsociadosInstrumento
+Proyectos de investigación asociados al instrumento
+#### AnotacionesCartograficoTemporalesIntrumento
+Descripción del origen, localización y ámbito de vigencia de un instrumento en términos cartográficos (geográfico, socio-cultural) y cronológicos
+#### descriptorLibreInstrumento
+Categoría que agrupa un conjunto de elementos específicos no clasificables en términos de los demás descriptores de la base de datos
+#### enlacesYArchivos
+URLs de recursos relacionados con el instrumento
+### medio
+#### nombreMedio
+Denominación comúnmente utilizada para designar el medio sonoro o formato
+#### nombresAlternativos
+Otras denominaciones del medio sonoro o el formato asociadas a determinado contexto sociocultural.
+#### instrumentos
+Instrumentos musicales (convencionales o no) que participan del medio sonoro o formato, acompañados de su rol (Función que desempeña cada instrumento dentro del discurso sonoro) y cantidad (Número que representa la cantidad de instrumentos que participan del medio o formato).
+#### proyectosAsociados
+Proyectos de investigación asociados al medio o formato
+#### anotacionesCT
+Descripción del origen, localización y ámbito de vigencia dede un medio o formato en términos cartográficos (geográfico, socio-cultural) y cronológicos
+#### descriptorLibre
+Categoría que agrupa un conjunto de elementos específicos no clasificables en términos de los demás descriptores de la base de datos
+#### EnlacesYArchivos
+URLs de recursos relacionados con el medio
+### sistema
+#### nombreSistema
+Denominación comúnmente utilizada para designar el sistema sonoro. (Ejemplos) Sistema de afinación (temperado, no temperado, afinación justa); sistema de organización melódico-armónica-contrapuntística (tonal, modal, interválica libre, serial, politonal, polimodal); Sistemas rítmicos (polirítmia, heterorrítmia, libre, independiente, en compases-compas-); polimétrico, heterométrico;
+#### descripción
+Texto que resume de manera abreviada, objetiva y precisa, aspectos como la procedencia, el tipo y las características del sistema sonoro, sin interpretación crítica y sin mención expresa del autor del resumen.
+#### nombresAlternativos
+Otras denominaciones del sistema sonoro asociadas a determinado contexto sociocultural.
+#### SistemasRelacionados
+Sistemas sonoros que guardan alguna relación (no jerárquica) con el sistema actual
+#### sistemasPadre
+Sistemas de los cuales proviene el actual (relación jerárquica)
+#### sistemasHijo
+Sistemas que se derivan del actual (relación jerárquica)
+#### proyectosAsociados
+Proyectos de investigación asociados al sistema
+#### anotacionesCT
+Descripción del origen, localización y ámbito de vigencia de un sistema sonoro en términos cartográficos (geográfico, socio-cultural) y cronológicos
+#### descriptoresLibres
+Categoría que agrupa un conjunto de elementos específicos no clasificables en términos de los demás descriptores de la base de datos
+#### EnlacesYArchivos
+URLs de recursos relacionados con el sistema sonoro
+### materia
+#### nombreMateria
+Denominación formal y estandarizada utilizada para designarla materia o disciplina
+#### descripcion
+Texto que resume de manera abreviada, objetiva y precisa, aspectos como la procedencia, el tipo y las características de la materia o disciplina, sin interpretación crítica y sin mención expresa del autor del resumen
+#### nombresAlternativos
+Otras denominaciones de la materia o disciplina asociadas a determinado contexto epistemológico, académico, regional o sociocultural
+#### materiasRelacionadas
+Materias o disciplinas que guardan alguna relación (no jerárquica) con la materia actual
+#### padre
+Materias o disciplinas de las cuales proviene la actual (relación jerárquica)
+#### hijas
+Materias o disciplinas que se derivan del actual (relación jerárquica)
+#### descriptoresLibres
+Categoría que agrupa un conjunto de elementos específicos no clasificables en términos de los demás descriptores de la base de datos
+#### enlacesYArchivos
+URLs de recursos relacionados con la materia o disciplina
+### genero
+#### nombreGenero
+Denominación comúnmente utilizada para designar el género o forma musical
+#### descripcion
+Texto que resume de manera abreviada, objetiva y precisa, aspectos como la procedencia, el tipo y las características de la materia o disciplina, sin interpretación crítica y sin mención expresa del autor del resumen
+#### nombresAlternativos
+Otras denominaciones del género o forma musical asociadas a determinado contexto sociocultural
+#### generosRelacionados
+Géneros o formas musicales que guardan alguna relación (no jerárquica) con el género actual
+#### padres
+Géneros o formas musicales de los cuales proviene el actual (relación jerárquica)
+#### hijos
+Géneros o formas musicales que se derivan del actual (relación jerárquica)
+#### mediosAsociados
+Medios sonoros o formatos en los cuales se suele interpretar el género o forma musical
+#### sistemasAsociados
+Sistemas sonoros relacionados con el género o forma musical
+#### idioma
+Sistema o sistemas lingüisticos en los que está construido el recurso. Puede referirse a familia lingüística, idioma o dialecto. Por lo tanto no coincide totalmente con el estándar ISO 639-1.
+#### proyectosAsociados
+Proyectos de investigación asociados al género o forma musical
+#### anotacionesCT
+Descripción del origen, localización y ámbito de vigencia género o forma musical en términos cartográficos (geográfico, socio-cultural) y cronológicos
+#### descriptoresLibres
+Categoría que agrupa un conjunto de elementos específicos no clasificables en términos de los demás descriptores de la base de datos
+#### enlacesYArchivos
+URLs de recursos relacionados con el género o forma musical
+### diccionario
+#### tabla
+Entidad de la base de datos
+#### campoAbreviado
+Abreviatura del nombre del campo
+#### campoLargo
+Nombre extendido del campo
+#### definicion
+Expresión que explica y delimita el concepto del campo
+### genero no Musical
+#### nombreGenero
+Denominación comúnmente utilizada para designar el género no musical
+#### descripcion
+Texto que resume de manera abreviada, objetiva y precisa, aspectos como la procedencia, el tipo y las características del género o forma no musical, sin interpretación crítica y sin mención expresa del autor del resumen.
+#### nombresAlternativos
+Otras denominaciones del genero o forma no musical asociadas a determinado contexto sociocultural.
+#### generosRelacionados
+Géneros o formas no musicales que guardan alguna relación (no jerárquica) con el género actual
+#### padres
+Géneros o formas no musicales de los cuales proviene el actual (relación jerárquica)
+#### hijos
+Géneros o formas no musicales que se derivan del actual (relación jerárquica)
+#### idiomas
+Sistema o sistemas lingüísticos en los que está construido el género o forma no musical. Puede referirse a familia lingüística, idioma o dialecto. Por lo tanto no coincide totalmente con el estándar ISO 639-1.
+#### anotacionesCT
+Descripción del origen, localización y ámbito de vigencia del género o forma no musical en términos cartográficos (geográfico, socio-cultural) y cronológicos
+#### descriptoresLibres
+Categoría que agrupa un conjunto de elementos específicos no clasificables en términos de los demás descriptores de la base de datos
+#### enlacesYArchivos
+URLs de recursos relacionados con el género o forma no musical
 
