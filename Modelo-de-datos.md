@@ -63,5 +63,25 @@ URLs de recursos relacionados con el actor
 El nombre de una entidad corporativa o de la primera entidad subordinada cuando hay alguna presente; el nombre de una jurisdicción bajo la cual se asientan: una entidad corporativa, la sección de una ciudad o el título de una obra; o el nombre de una jurisdicción que corresponde también a una entidad eclesiástica.
 #### contenedor
 Actores que forman parte de una reunión
+### Recurso
+#### titulo
+Título completo del documento
+#### descripcion
+Texto que resume de manera abreviada, objetiva y precisa, aspectos como la procedencia, el tipo y el contenido del recurso, sin interpretación crítica y sin mención expresa del autor del resumen.
+#### obrasRelacionadas
+Obras que están incluidas o mencionadas en el recurso
+#### numerosNormalizados
+Estándar que identifica unívocamente el recurso y sigla que identifica el estándar universal correspondiente
+#### faceta
+Código alfanumérico interno, propio de la unidad de información, que identifica el recurso
+#### mencionesDeResponsabilidad
+Actores responsables de la existencia del recurso.
+#### contenedor
+Indicación que precisa si un determinado recurso contiene o no otros recursos
+#### fuente
+Datos técnicos relacionados con el origen del recurso.
+#### tipo
+Descripción de la categoría a la que pertenece el recurso
+
 
 
