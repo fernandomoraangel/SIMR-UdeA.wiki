@@ -118,7 +118,7 @@ Fechas relacionadas con el desarrollo o el objeto del proyecto.
 Categoría que agrupa un conjunto de elementos específicos no clasificables en términos de los demás descriptores de la base de datos
 #### enlacesYArchivos
 URLs de recursos relacionados con el proyecto
-### fondo
+### Fondo
 #### nombreDelFondo
 Nombre que identifica unívocamente el fondo documental y que fue asignado en el momento de su constitución
 #### fechaCreacionFondo
