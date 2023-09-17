@@ -97,15 +97,15 @@ Elemento tangible que hace parte de la colección y que puede o no contener otro
 Número que identifica unívocamente un ejemplar correspondiente a un recurso determinado
 #### disponibilidad
 Palabra o frase que describe si el ejemplar se encuentra dispuesto para su uso y en caso contrario, en dónde se encuentra.
-#### fondo
+#### Fondo
 Conjunto orgánico de documentos reunidos en un proceso natural que han sido generados o recibidos por una persona física o jurídica, pública o privada, a lo largo de su existencia y en el ejercicio de las actividades y las funciones que le son propias
 #### coleccion
 Es el conjunto de documentos reunidos según criterios subjetivos (un tema determinado) y que por lo tanto, no conserva una estructura orgánica ni responde al principio de procedencia
-#### procedencia
+#### Procedencia
 Es el conjunto de documentos reunidos según criterios subjetivos (un tema determinado) y que por lo tanto, no conserva una estructura orgánica ni responde al principio de procedencia
 #### estado
 Descripción del momento del ciclo de vida y propiedades fìsicas actuales de un ejemplar.
-### proyecto
+### Proyecto
 #### nombreProyecto
 Nombre que identifica unívocamente el proyecto de investigación.
 #### estadoProyecto
@@ -127,7 +127,7 @@ Fecha en la cual se constituye, formalmente, el fondo documental
 Categoría que describe o agrupa el tipo de elementos principales presentes en el fondo documental
 #### propiedadComodato
 Descripción concisa del tipo de relación de posesión que se tiene sobre el fondo documental y documentos que respaldan esa relación
-### coleccion
+### Colección
 #### nombreColeccion
 Nombre que identifica unívocamente la colección documental y que fue asignado en el momento de su constitución
 #### fechaColeccion
@@ -136,7 +136,7 @@ Fecha en la cual se constituye, formalmente, la colección documental
 Categoría que describe o agrupa el tipo de elementos principales presentes en la colección documental
 #### propiedadComodatoColeccion
 Descripción concisa del tipo de relación de posesión que se tiene sobre el fondo documental y documentos que respaldan esa relación
-### instrumento
+### Instrumento
 #### NombreInstrumento
 Denominación comúnmente utilizada para designar el instrumento musical
 #### clasificacionInstrumento
@@ -151,7 +151,7 @@ Descripción del origen, localización y ámbito de vigencia de un instrumento e
 Categoría que agrupa un conjunto de elementos específicos no clasificables en términos de los demás descriptores de la base de datos
 #### enlacesYArchivos
 URLs de recursos relacionados con el instrumento
-### medio
+### Medio
 #### nombreMedio
 Denominación comúnmente utilizada para designar el medio sonoro o formato
 #### nombresAlternativos
@@ -166,7 +166,7 @@ Descripción del origen, localización y ámbito de vigencia dede un medio o for
 Categoría que agrupa un conjunto de elementos específicos no clasificables en términos de los demás descriptores de la base de datos
 #### EnlacesYArchivos
 URLs de recursos relacionados con el medio
-### sistema
+### Sistema
 #### nombreSistema
 Denominación comúnmente utilizada para designar el sistema sonoro. (Ejemplos) Sistema de afinación (temperado, no temperado, afinación justa); sistema de organización melódico-armónica-contrapuntística (tonal, modal, interválica libre, serial, politonal, polimodal); Sistemas rítmicos (polirítmia, heterorrítmia, libre, independiente, en compases-compas-); polimétrico, heterométrico;
 #### descripción
@@ -187,7 +187,7 @@ Descripción del origen, localización y ámbito de vigencia de un sistema sonor
 Categoría que agrupa un conjunto de elementos específicos no clasificables en términos de los demás descriptores de la base de datos
 #### EnlacesYArchivos
 URLs de recursos relacionados con el sistema sonoro
-### materia
+### Materia
 #### nombreMateria
 Denominación formal y estandarizada utilizada para designarla materia o disciplina
 #### descripcion
@@ -204,7 +204,7 @@ Materias o disciplinas que se derivan del actual (relación jerárquica)
 Categoría que agrupa un conjunto de elementos específicos no clasificables en términos de los demás descriptores de la base de datos
 #### enlacesYArchivos
 URLs de recursos relacionados con la materia o disciplina
-### genero
+### Género
 #### nombreGenero
 Denominación comúnmente utilizada para designar el género o forma musical
 #### descripcion
