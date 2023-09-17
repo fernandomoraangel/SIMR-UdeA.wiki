@@ -240,7 +240,7 @@ Abreviatura del nombre del campo
 Nombre extendido del campo
 #### definicion
 Expresión que explica y delimita el concepto del campo
-### genero no Musical
+### Género no Musical
 #### nombreGenero
 Denominación comúnmente utilizada para designar el género no musical
 #### descripcion
