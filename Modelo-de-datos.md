@@ -231,7 +231,7 @@ Descripción del origen, localización y ámbito de vigencia género o forma mus
 Categoría que agrupa un conjunto de elementos específicos no clasificables en términos de los demás descriptores de la base de datos
 #### enlacesYArchivos
 URLs de recursos relacionados con el género o forma musical
-### diccionario
+### Diccionario
 #### tabla
 Entidad de la base de datos
 #### campoAbreviado
