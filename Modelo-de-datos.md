@@ -72,7 +72,7 @@ Estándar que identifica unívocamente el recurso y sigla que identifica el est�
 #### faceta
 Código alfanumérico interno, propio de la unidad de información, que identifica el recurso
 #### mencionesDeResponsabilidad
-Actores responsables de la existencia del recurso.
+Actores responsables de la existencia del recurso. Consiste en uno o más nombres, frases o grupos de caracteres relacionados con la identificación y/o función de cualquier persona o entidad corporativa responsable de contribuir en la creación o realización del contenido intelectual o artístico de una obra comprendida en el recurso descrito. **ISBD**
 #### contenedor
 Indicación que precisa si un determinado recurso contiene o no otros recursos
 #### fuente
