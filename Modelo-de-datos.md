@@ -1,27 +1,15 @@
 # Modelo de datos
 ## Tablas, campos y subcampos
 ### Obra
-#### Título 
-El título de una obra debe seguir el siguiente formato:
-
-Mayúsculas iniciales: Comienza con una letra mayúscula en la primera palabra del título y cualquier otra palabra que sea un nombre propio o una palabra que normalmente comienza con mayúscula, como un acrónimo.
-
-Mayúsculas en nombres propios: Los nombres de autores, lugares, instituciones u otras palabras que sean nombres propios deben escribirse con mayúsculas iniciales.
-
-Mayúsculas en títulos específicos: Si el título de la obra contiene un título específico, como el nombre de un libro dentro de un libro, este título específico también debe comenzar con una letra mayúscula.
-
-Puntuación y formato: Usa la puntuación adecuada según las normas gramaticales. Las comas, puntos, dos puntos, etc., deben colocarse de acuerdo con las reglas del idioma. Si el título incluye un subtítulo, este generalmente se separa del título principal con dos puntos (:).
-
-Cursiva o comillas: El título de la obra se debe resaltar de alguna manera para distinguirlo del resto del texto. Esto se logra generalmente utilizando cursiva o comillas. Las normas pueden variar según la institución o el sistema de catalogación, por lo que es importante seguir las pautas específicas de catalogación de la biblioteca en la que estés trabajando.
-
-Traducciones: Si el título de la obra está en un idioma diferente al idioma de catalogación, generalmente se proporciona la traducción del título en el idioma de catalogación entre paréntesis o corchetes.
-
-Aquí tienes un ejemplo de cómo podría verse el título de una obra siguiendo estas normas:
-
-Título en inglés (cursiva o comillas): "The Art of Writing: A Guide to Creative Writing"
-
-Título en español (entre paréntesis o corchetes): "El Arte de Escribir: Una Guía de Escritura Creativa"
-Título de la obra
+Elemento abstracto que hace referencia al resultado de un trabajo creativo que constituye una unidad en si mismo.
+#### Título: 
+El título propio es el nombre principal de un documento incluyendo cualquier título alternativo, pero excluyendo los títulos paralelos y el subtítulo y/o la información complementario sobre el título.
+Transcripción: 
+El título propio se transcribirá exactamente como aparezca en la fuente principal de información, incluyendo acentos, signos diacríticos y erratas, aunque sin atenerse necesariamente a su forma  de puntuación o de utilización de mayúsculas.
+Títulos paralelos: 
+El título paralelo es el título propio en otro dialecto, lengua y/o escritura; o un título en otro dialecto, lengua o escritura que se presenta como equivalente al título propio; o el título propio repetido con información al título en otro dialecto, lengua y/o escritura.
+Subtítulo o información complementaria sobre el título:
+Se define como una palabra o frase que aparece unida y subordinada al título propio, al título paralelo o a otros títulos, y que califica, explica o complementa el título al que se refiere, o hace alusión a la condición, contenido, etc,del documento. 
 #### Descripción
 Texto que resume de manera abreviada, objetiva y precisa, aspectos como la procedencia, el tipo y las características de la obra, sin interpretación crítica y sin mención expresa del autor del resumen.
 #### Tipo
