@@ -5,6 +5,7 @@ Elemento abstracto que hace referencia al resultado de un trabajo creativo que c
 #### Título: 
 El título propio es el nombre principal de un documento incluyendo cualquier título alternativo, pero excluyendo los títulos paralelos y el subtítulo y/o la información complementario sobre el título.
 Transcripción: 
+
 El título propio se transcribirá exactamente como aparezca en la fuente principal de información, incluyendo acentos, signos diacríticos y erratas, aunque sin atenerse necesariamente a su forma  de puntuación o de utilización de mayúsculas.
 Títulos paralelos: 
 El título paralelo es el título propio en otro dialecto, lengua y/o escritura; o un título en otro dialecto, lengua o escritura que se presenta como equivalente al título propio; o el título propio repetido con información al título en otro dialecto, lengua y/o escritura.
