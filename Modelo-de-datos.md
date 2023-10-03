@@ -42,6 +42,7 @@ Proyectos de investigación asociados al recurso
 #### enlacesYArchivos
 URLs de recursos relacionados con el recurso
 ### Actor
+Sujeto (natural o jurídico) relacionado con un registro por distintas razones
 #### Nombre
 El nombre constituye un nombre de pila o es un nombre que consiste en palabras, iniciales, letras, etc. que tiene un formato en orden directo.
 #### Apellidos
@@ -61,6 +62,7 @@ El nombre de una entidad corporativa o de la primera entidad subordinada cuando 
 #### contenedor
 Actores que forman parte de una reunión
 ### Recurso
+Elemento tangible que hace parte de la colección y que puede o no contener otros recursos.
 #### titulo
 Título completo del documento
 #### descripcion
@@ -98,6 +100,7 @@ Categoría que agrupa un conjunto de elementos específicos no clasificables en 
 #### enlacesYArchivos
 URLs de recursos relacionados con el recurso
 ### Ejemplar
+Cada uno de las ítems de un documento resultado de una determinada edición o tiraje. (Dirección de Bibliotecas Tecnológico de Monterrey, 2015)
 #### recurso
 Elemento tangible que hace parte de la colección y que puede o no contener otros recursos.
 #### idEjemplar
@@ -113,6 +116,7 @@ Es el conjunto de documentos reunidos según criterios subjetivos (un tema deter
 #### estado
 Descripción del momento del ciclo de vida y propiedades fìsicas actuales de un ejemplar.
 ### Proyecto
+Proyectos de investigación o extensión asociados a un registro
 #### nombreProyecto
 Nombre que identifica unívocamente el proyecto de investigación.
 #### estadoProyecto
@@ -126,6 +130,7 @@ Categoría que agrupa un conjunto de elementos específicos no clasificables en 
 #### enlacesYArchivos
 URLs de recursos relacionados con el proyecto
 ### Fondo
+Fondo bibliográfico de una unidad de información o una parte bien caracterizada por  su disciplina, procedencia, o encuadernación, etc. (Dirección de Bibliotecas  Tecnológico de Monterrey, 2015)
 #### nombreDelFondo
 Nombre que identifica unívocamente el fondo documental y que fue asignado en el momento de su constitución
 #### fechaCreacionFondo
@@ -135,6 +140,7 @@ Categoría que describe o agrupa el tipo de elementos principales presentes en e
 #### propiedadComodato
 Descripción concisa del tipo de relación de posesión que se tiene sobre el fondo documental y documentos que respaldan esa relación
 ### Colección
+Conjunto de elementos pertenecientes a la unidad de información que presenta una unidad temática
 #### nombreColeccion
 Nombre que identifica unívocamente la colección documental y que fue asignado en el momento de su constitución
 #### fechaColeccion
@@ -144,6 +150,7 @@ Categoría que describe o agrupa el tipo de elementos principales presentes en l
 #### propiedadComodatoColeccion
 Descripción concisa del tipo de relación de posesión que se tiene sobre el fondo documental y documentos que respaldan esa relación
 ### Instrumento
+Objeto que produce sonido y es utilizado para hacer música.
 #### NombreInstrumento
 Denominación comúnmente utilizada para designar el instrumento musical
 #### clasificacionInstrumento
@@ -159,6 +166,7 @@ Categoría que agrupa un conjunto de elementos específicos no clasificables en 
 #### enlacesYArchivos
 URLs de recursos relacionados con el instrumento
 ### Medio
+Objeto que produce sonido y es utilizado para hacer música.
 #### nombreMedio
 Denominación comúnmente utilizada para designar el medio sonoro o formato
 #### nombresAlternativos
@@ -174,6 +182,7 @@ Categoría que agrupa un conjunto de elementos específicos no clasificables en 
 #### EnlacesYArchivos
 URLs de recursos relacionados con el medio
 ### Sistema
+Conjunto de elementos correlacionados que definen la estructura musical en relación con un aspecto específico (aplica únicamente a recursos de carácter musical).
 #### nombreSistema
 Denominación comúnmente utilizada para designar el sistema sonoro. (Ejemplos) Sistema de afinación (temperado, no temperado, afinación justa); sistema de organización melódico-armónica-contrapuntística (tonal, modal, interválica libre, serial, politonal, polimodal); Sistemas rítmicos (polirítmia, heterorrítmia, libre, independiente, en compases-compas-); polimétrico, heterométrico;
 #### descripción
@@ -195,6 +204,7 @@ Categoría que agrupa un conjunto de elementos específicos no clasificables en 
 #### EnlacesYArchivos
 URLs de recursos relacionados con el sistema sonoro
 ### Materia
+Áreas o campos del conocimiento dentro de los cuales se inscribe o podría relacionarse el recurso.
 #### nombreMateria
 Denominación formal y estandarizada utilizada para designarla materia o disciplina
 #### descripcion
@@ -212,6 +222,7 @@ Categoría que agrupa un conjunto de elementos específicos no clasificables en 
 #### enlacesYArchivos
 URLs de recursos relacionados con la materia o disciplina
 ### Género
+Categoría que reúne obras musicales que comparten diversos criterios de afinidad en términos estructurales, de función social o de contexto.
 #### nombreGenero
 Denominación comúnmente utilizada para designar el género o forma musical
 #### descripcion
@@ -248,6 +259,7 @@ Nombre extendido del campo
 #### definicion
 Expresión que explica y delimita el concepto del campo
 ### Género no Musical
+Categoría que reúne recursos que comparten diversos criterios, no musicales, de afinidad en términos estructurales, de función social o de contexto.
 #### nombreGenero
 Denominación comúnmente utilizada para designar el género no musical
 #### descripcion
