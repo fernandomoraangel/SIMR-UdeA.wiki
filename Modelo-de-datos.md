@@ -81,6 +81,7 @@ Indicación que precisa si un determinado recurso contiene o no otros recursos
 Datos técnicos relacionados con el origen del recurso.
 #### tipo
 Descripción de la categoría a la que pertenece el recurso
+Las categorías de Tipo de medio consignan el tipo o los tipos de soportes utilizados para transmitir el contenido del recurso. Las categorías reflejan, en general, el formato del medio de almacenamiento y alojamiento de un soporte en combinación  con el tipo de dispositivo de intermediación necesario para representar, ver, poner en funcionamiento,etc., el contenido de un recurso. Ejemplos: Música (interpretada): audio, imagen(cartográfica; en movimiento; bidimensional): video **ISBD**
 #### AnotacionesCartograficoTemporales
 Descripción del origen, localización y ámbito de vigencia del recurso en términos cartográficos (geográfico, socio-cultural)  y cronológicos
 #### materia
