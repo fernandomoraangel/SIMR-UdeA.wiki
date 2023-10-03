@@ -232,10 +232,6 @@ Texto que resume de manera abreviada, objetiva y precisa, aspectos como la proce
 Otras denominaciones del género o forma musical asociadas a determinado contexto sociocultural
 #### generosRelacionados
 Géneros o formas musicales que guardan alguna relación (no jerárquica) con el género actual
-#### padres
-Géneros o formas musicales de los cuales proviene el actual (relación jerárquica)
-#### hijos
-Géneros o formas musicales que se derivan del actual (relación jerárquica)
 #### mediosAsociados
 Medios sonoros o formatos en los cuales se suele interpretar el género o forma musical
 #### sistemasAsociados
