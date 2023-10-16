@@ -69,14 +69,16 @@ Título completo del documento
 Texto que resume de manera abreviada, objetiva y precisa, aspectos como la procedencia, el tipo y el contenido del recurso, sin interpretación crítica y sin mención expresa del autor del resumen.
 Diferentes formas de describir un recurso:(RDA Pág 1-7) Hay tres formas diferentes de descripción: 
 ##### a) Descripción integral: 
-Puede utilizarse para describir un recurso como un todo. puede utilizarse para describir cualquiera de los siguientes tipos de recursos:  -
+Puede utilizarse para describir un recurso como un todo. puede utilizarse para describir cualquiera de los siguientes tipos de recursos:  
 - Un recurso publicado como una unidad individual(por ej., un disco sonoro individual, un documento en PDF)
-- Una monografía en varias partes
+- Una monografía en varias partes (por ej., tres videocasetes publicados como un conjunto, un kit que consiste en un videodisco, un modelo y un folleto instructivo)
+- Una Una publicación seriada (por ej., un magazín publicado en entregas actualizables, un sitio web que se actualiza periódicamente)
+- Una colección de dos o más unidades publicadas por un coleccionista privado, un vendedor, una biblioteca, un archivo. etc. (por ej., una colección privada de datos de imágenes digitales compiladas por un museo, un archivo de documentos personales).
 ##### b) Descripción analítica
 ##### c) Descripción jerárquica 
-#### obrasRelacionadas
+#### Obras relacionadas
 Obras que están incluidas o mencionadas en el recurso
-#### numerosNormalizados
+#### Números Normalizados
 Estándar que identifica unívocamente el recurso y sigla que identifica el estándar universal correspondiente
 #### faceta
 Código alfanumérico interno, propio de la unidad de información, que identifica el recurso
