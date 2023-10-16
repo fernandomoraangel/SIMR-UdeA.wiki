@@ -83,13 +83,14 @@ Puede usarse para describir una parte de un recurso mayor. Se puede usar para de
 - Una parte de una monografía en varias partes (por ej., una fotobanda editada como una parte de un conjunto que contiene la fotobanda, una cinta sonora y un folleto)
 - Una parte de una publicación seriada (por ej., un volumen individual de una serie, una entrega individual de una publicación periódica, un artículo en un magazín o en una revista en línea)
 - Una parte de un recurso integrable (por ej., un capítulo en un manual administrativo editado como un volumen de hojas intercambiables, un informe borrador en un sitio web actualizado regularmente)
-##### c) Descripción jerárquica
 - Una parte de una colección agrupada por un coleccionista privado, un vendedor, una biblioteca, un archivo, etc. (por ej., un conjunto de litografías en una colección de arte impreso, un registro digital de una actuación en una base de datos compilada por un teatro d repertorio).
 Es posible preparar descripciones analíticas separadas para cualquier número de partes de un recurso más amplio (i.e., para una parte solamente, para dos o más partes seleccionadas, o para todas las partes del recurso).
 Cuando se utiliza una descripción analítica, registre los detalles relacionados con un recurso más amplio o con otras partes del recurso en cualquiera de las siguientes formas que sean aplicables:
 - Como una mención de serie (véase 2.12)
 - Como una relación con una obra relacionada (véase 25.1)
 - Como una relación de una manifestación relacionada ( véase 27.1)
+##### c) Descripción jerárquica
+
 #### Obras relacionadas
 Obras que están incluidas o mencionadas en el recurso
 #### Números Normalizados
