@@ -90,6 +90,9 @@ Cuando se utiliza una descripción analítica, registre los detalles relacionado
 - Como una relación con una obra relacionada (véase 25.1)
 - Como una relación de una manifestación relacionada ( véase 27.1)
 ##### c) Descripción jerárquica
+Se usa para describir un recurso que consiste de dos o más partes. Combina tanto una descripción integral del todo como descripciones analíticas de una o más de las partes. Si las partes del recurso se subdividen en sus propias partes, se pueden crear descripciones analíticas esas nuevas subdivisiones.
+Para pautas sobre la presentación de una descripción jerárquica de acuerdo con las especificaciones ISBD para descripciones multinivel, véase el apéndice D(D.1.3).
+Para instrucciones sobre el registro  de relaciones entre obras, expresiones, manifestaciones e ítems, véanse los capítulos 24-28.
 
 #### Obras relacionadas
 Obras que están incluidas o mencionadas en el recurso
