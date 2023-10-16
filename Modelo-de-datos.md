@@ -73,7 +73,10 @@ Puede utilizarse para describir un recurso como un todo. puede utilizarse para d
 - Un recurso publicado como una unidad individual(por ej., un disco sonoro individual, un documento en PDF)
 - Una monografía en varias partes (por ej., tres videocasetes publicados como un conjunto, un kit que consiste en un videodisco, un modelo y un folleto instructivo)
 - Una Una publicación seriada (por ej., un magazín publicado en entregas actualizables, un sitio web que se actualiza periódicamente)
-- Una colección de dos o más unidades publicadas por un coleccionista privado, un vendedor, una biblioteca, un archivo. etc. (por ej., una colección privada de datos de imágenes digitales compiladas por un museo, un archivo de documentos personales).
+- Una colección de dos o más unidades publicadas por un coleccionista privado, un vendedor, una biblioteca, un archivo. etc. (por ej., una colección privada de programas impresos de teatro, una base de datos de imágenes digitales compiladas por un museo, un archivo de documentos personales).Cuando se usa una descripción integral para un recurso que contiene más de una parte, registre los detalles de las partes del recurso en cualquiera de las siguientes formas que sean aplicables:
+- Como parte de la descripción del soporte
+- Como una relación con una obra relacionada
+- Como una relación de una manifestación relacionada.( Manifestación se refiere a la materialización física de la expresión de una obra).
 ##### b) Descripción analítica
 ##### c) Descripción jerárquica 
 #### Obras relacionadas
