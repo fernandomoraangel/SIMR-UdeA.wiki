@@ -74,11 +74,22 @@ Puede utilizarse para describir un recurso como un todo. puede utilizarse para d
 - Una monografía en varias partes (por ej., tres videocasetes publicados como un conjunto, un kit que consiste en un videodisco, un modelo y un folleto instructivo)
 - Una Una publicación seriada (por ej., un magazín publicado en entregas actualizables, un sitio web que se actualiza periódicamente)
 - Una colección de dos o más unidades publicadas por un coleccionista privado, un vendedor, una biblioteca, un archivo. etc. (por ej., una colección privada de programas impresos de teatro, una base de datos de imágenes digitales compiladas por un museo, un archivo de documentos personales).Cuando se usa una descripción integral para un recurso que contiene más de una parte, registre los detalles de las partes del recurso en cualquiera de las siguientes formas que sean aplicables:
-- Como parte de la descripción del soporte
-- Como una relación con una obra relacionada
-- Como una relación de una manifestación relacionada.( Manifestación se refiere a la materialización física de la expresión de una obra).
-##### b) Descripción analítica
-##### c) Descripción jerárquica 
+- Como parte de la descripción del soporte (véase 3.1.4)
+- Como una relación con una obra relacionada (véase 25.1)
+- Como una relación de una manifestación relacionada. Véase 27.1)( Manifestación se refiere a la materialización física de la expresión de una obra).
+##### b) Descripción analítica:
+Puede usarse para describir una parte de un recurso mayor. Se puede usar para describir cualquiera de los siguientes tipos de pates:
+- Una parte en un recurso más amplio editado como una sola unidad (por ej., la música para una canción individual impresa como parte de un volumen que contiene música para doce canciones, una imagen en teledetección de una base de datos que contiene trescientas imágenes)
+- Una parte de una monografía en varias partes (por ej., una fotobanda editada como una parte de un conjunto que contiene la fotobanda, una cinta sonora y un folleto)
+- Una parte de una publicación seriada (por ej., un volumen individual de una serie, una entrega individual de una publicación periódica, un artículo en un magazín o en una revista en línea)
+- Una parte de un recurso integrable (por ej., un capítulo en un manual administrativo editado como un volumen de hojas intercambiables, un informe borrador en un sitio web actualizado regularmente)
+##### c) Descripción jerárquica
+- Una parte de una colección agrupada por un coleccionista privado, un vendedor, una biblioteca, un archivo, etc. (por ej., un conjunto de litografías en una colección de arte impreso, un registro digital de una actuación en una base de datos compilada por un teatro d repertorio).
+Es posible preparar descripciones analíticas separadas para cualquier número de partes de un recurso más amplio (i.e., para una parte solamente, para dos o más partes seleccionadas, o para todas las partes del recurso).
+Cuando se utiliza una descripción analítica, registre los detalles relacionados con un recurso más amplio o con otras partes del recurso en cualquiera de las siguientes formas que sean aplicables:
+- Como una mención de serie (véase 2.12)
+- Como una relación con una obra relacionada (véase 25.1)
+- Como una relación de una manifestación relacionada ( véase 27.1)
 #### Obras relacionadas
 Obras que están incluidas o mencionadas en el recurso
 #### Números Normalizados
