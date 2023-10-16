@@ -71,7 +71,7 @@ Texto que resume de manera abreviada, objetiva y precisa, aspectos como la proce
 #### Hay tres formas diferentes de descripción: 
 a) Descripción integral: Puede utilizarse para describir un recurso como un todo. puede utilizarse para describir cualquiera de los siguientes tipos de recursos: 
 #### Un recurso publicado como una unidad individual(por ej., un disco sonoro individual, un documento en PDF)
-#### Una monografía en ambas partes
+#### Una monografía en varias partes
 b) Descripción analítica
 c) Descripción jerárquica 
 #### obrasRelacionadas
