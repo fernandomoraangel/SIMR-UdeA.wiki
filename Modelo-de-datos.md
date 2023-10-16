@@ -159,6 +159,7 @@ Categoría que agrupa un conjunto de elementos específicos no clasificables en 
 URLS de recursos relacionados con el proyecto
 ### Fondo
 Fondo bibliográfico de una unidad de información o una parte bien caracterizada por  su disciplina, procedencia, o encuadernación, etc. (Dirección de Bibliotecas  Tecnológico de Monterrey, 2015)
+- Es la totalidad de los documentos sin tener en cuenta la forma o soporte, orgánicamente creado y/o acumulado y utilizado por un individuo, familia o entidad en el curso de las actividades o funciones de su creador. En la descripción archivística, el fondo es el nivel más alto de descripción cuando se realiza la descripción en dos o más niveles. De igual manera, un lote de material puede contener más de un fondo.
 #### Nombre del fondo
 Nombre que identifica unívocamente el fondo documental y que fue asignado en el momento de su constitución
 #### Fecha creación fondo
