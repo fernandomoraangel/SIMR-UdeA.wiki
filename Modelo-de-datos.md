@@ -17,30 +17,30 @@ Texto que resume de manera abreviada, objetiva y precisa, aspectos como la proce
 Indicación que precisa si una determinada obra contiene o no otras obras y cuáles son los títulos de esas obras.
 #### Asiento ligado
 Es un identificador de una segunda obra y su relación con la actual. Sus campo son: dirección (A-B: de la obra actual a la registrada como asiento ligado, B-A o bi-direccional); Fuente (Nombre del actor que proporciona la información necesaria para establecer la relación)
-#### Género Forma
+#### Género forma
 Categoría que reúne obras musicales que comparten diversos criterios de afinidad en términos estructurales, de función social o de contexto o denominación por parte de un grupo social determinado
 #### Materia
-#### Medio Sonoro
+#### Medio sonoro
 Tipo de agrupación, instrumento o Instrumentos musicales (cantidad) que caracterizan el recurso (aplica únicamente a recursos de carácter musical).
 Áreas o campos del conocimiento dentro de los cuales se inscribe o podría relacionarse el recurso.
-#### Sistema Sonoro
-Conjunto de elementos correlacionados que definen la estructura musical en relación con un aspecto específico (aplica únicamente a recursos de carácter musical). Por ejemplo: Sistemas de afinación (temperado, no temperado, afinación justa); sistema de organización melódico-armónica-contrapuntística (tonal, modal, interválica libre, serial, politonal, polimodal); Sistemas rítmicos (polirítmia, heterorítmia, libre, independiente, en compases-compas-); polimétrico, heterométrico.
+#### Sistema sonoro
+Conjunto de elementos correlacionados que definen la estructura musical en relación con un aspecto específico (aplica únicamente a recursos de carácter musical). Por ejemplo: Sistemas de afinación (temperado, no temperado, afinación justa); sistema de organización melódico-armónica-contrapuntística (tonal, modal, interválica libre, serial, politonal, polimodal); Sistemas rítmicos (polirítmia, heteronimia, libre, independiente, en compases-compas-); polimétrico, heterométrico.
 #### Idioma
-Sistema o sistemas lingüisticos en los que está construido el recurso. Puede referirse a familia lingüistica, idioma o dialecto. Por lo tanto no coincide totalmente con el estándar ISO 639-1.
+Sistema o sistemas lingüísticos en los que está construido el recurso. Puede referirse a familia lingüística, idioma o dialecto. Por lo tanto no coincide totalmente con el estándar ISO 639-1.
 #### Actor
 Sujeto(s) que interviene en el evento relacionado con la obra Incluye las menciones de responsabilidad pero no se limita a ellas.
-#### Denominación Regional
+#### Denominación regional
 Nombre con el cual un grupo social determinado identifica la obra.
 #### Género forma no musical
 Categorías que reúnen obras que comparten diversos criterios de afinidad en términos estructurales, de función social o de contexto y se aplican a obras no musicales o a asuntos no musicales de obras musicales.
-#### Anotación Cartográfico Temporal
+#### Anotación cartográfico temporal
 Descripción del origen, localización y ámbito de vigencia de una obra en términos cartográficos (geográfico, socio-cultural)  y cronológicos
 #### Descriptor libre
 Categoría que agrupa un conjunto de elementos específicos no clasificables en términos de los demás descriptores de la base de datos
 #### Proyectos asociados
 Proyectos de investigación asociados al recurso
 #### Enlaces y archivos
-URLs de recursos relacionados con el recurso
+URLS de recursos relacionados con el recurso
 ### Actor
 Sujeto (natural o jurídico) relacionado con un registro por distintas razones
 #### Nombre
@@ -59,11 +59,11 @@ Fecha o rango de fechas (año, mes, día) asociados a la obra por distintas razo
 URLs de recursos relacionados con el actor
 #### Nombre corporativo
 El nombre de una entidad corporativa o de la primera entidad subordinada cuando hay alguna presente; el nombre de una jurisdicción bajo la cual se asientan: una entidad corporativa, la sección de una ciudad o el título de una obra; o el nombre de una jurisdicción que corresponde también a una entidad eclesiástica.
-#### contenedor
+#### Contenedor
 Actores que forman parte de una reunión
 ### Recurso
 Elemento tangible que hace parte de la colección y que puede o no contener otros recursos.
-#### titulo
+#### Título
 Título completo del documento
 #### Descripción
 Texto que resume de manera abreviada, objetiva y precisa, aspectos como la procedencia, el tipo y el contenido del recurso, sin interpretación crítica y sin mención expresa del autor del resumen.
@@ -91,15 +91,15 @@ Actores responsables de la existencia del recurso. Consiste en uno o más nombre
 Indicación que precisa si un determinado recurso contiene o no otros recursos
 #### Fuente
 Datos técnicos relacionados con el origen del recurso.
-#### tipo
+#### Tipo
 Descripción de la categoría a la que pertenece el recurso.
-Las categorías de Tipo de medio consignan el tipo o los tipos de soportes utilizados para transmitir el contenido del recurso. Las categorías reflejan, en general, el formato del medio de almacenamiento y alojamiento de un soporte en combinación  con el tipo de dispositivo de intermediación necesario para representar, ver, poner en funcionamiento,etc., el contenido de un recurso. Ejemplos: Música (interpretada): audio, imagen(cartográfica; en movimiento; bidimensional): video **ISBD**
+Las categorías de Tipo de medio consignan el tipo o los tipos de soportes utilizados para transmitir el contenido del recurso. Las categorías reflejan, en general, el formato del medio de almacenamiento y alojamiento de un soporte en combinación  con el tipo de dispositivo de intermediación necesario para representar, ver, poner en funcionamiento, etc., el contenido de un recurso. Ejemplos: Música (interpretada): audio, imagen(cartográfica; en movimiento; bidimensional): video **ISBD**
 #### Anotaciones cartográfico temporales
 Descripción del origen, localización y ámbito de vigencia del recurso en términos cartográficos (geográfico, socio-cultural)  y cronológicos
 #### Materia
 Áreas o campos del conocimiento dentro de los cuales se inscribe o podría relacionarse el recurso.
 #### Idiomas
-Sistema o sistemas lingüisticos en los que está construido el recurso. Puede referirse a familia lingüistica, idioma o dialecto. Por lo tanto no coincide totalmente con el estándar ISO 639-1.
+Sistema o sistemas lingüísticos en los que está construido el recurso. Puede referirse a familia lingüística, idioma o dialecto. Por lo tanto no coincide totalmente con el estándar ISO 639-1.
 #### Descripción técnica
 Identificación de  parámetros tecnológicos asociados al recurso.
 #### Material acompañante
@@ -111,12 +111,12 @@ Proyectos de investigación asociados al recurso
 #### Descriptor libre
 Categoría que agrupa un conjunto de elementos específicos no clasificables en términos de los demás descriptores de la base de datos
 #### Enlaces y Archivos
-URLs de recursos relacionados con el recurso
+URLS de recursos relacionados con el recurso
 ### Ejemplar
 Cada uno de las ítems de un documento resultado de una determinada edición o tiraje. (Dirección de Bibliotecas Tecnológico de Monterrey, 2015)
-#### recurso
+#### Recurso
 Elemento tangible que hace parte de la colección y que puede o no contener otros recursos.
-#### id Ejemplar
+#### Id Ejemplar
 Número que identifica unívocamente un ejemplar correspondiente a un recurso determinado
 #### Disponibilidad
 Palabra o frase que describe si el ejemplar se encuentra dispuesto para su uso y en caso contrario, en dónde se encuentra.
@@ -141,7 +141,7 @@ Fechas relacionadas con el desarrollo o el objeto del proyecto.
 #### Descriptores libres
 Categoría que agrupa un conjunto de elementos específicos no clasificables en términos de los demás descriptores de la base de datos
 #### Enlaces y archivos
-URLs de recursos relacionados con el proyecto
+URLS de recursos relacionados con el proyecto
 ### Fondo
 Fondo bibliográfico de una unidad de información o una parte bien caracterizada por  su disciplina, procedencia, o encuadernación, etc. (Dirección de Bibliotecas  Tecnológico de Monterrey, 2015)
 #### Nombre del fondo
@@ -166,7 +166,7 @@ Descripción concisa del tipo de relación de posesión que se tiene sobre el fo
 Objeto que produce sonido y es utilizado para hacer música.
 #### Nombre instrumento
 Denominación comúnmente utilizada para designar el instrumento musical
-#### clasificación instrumento
+#### Clasificación instrumento
 Sistema de clasificación de instrumentos musicales creado por Erich Moritz von Hornbostel y Curt Sachs.
 #### Nombres alternativos
 Otras denominaciones del instrumento asociadas a determinado contexto sociocultural.
@@ -177,7 +177,7 @@ Descripción del origen, localización y ámbito de vigencia de un instrumento e
 #### Descriptor libre instrumento
 Categoría que agrupa un conjunto de elementos específicos no clasificables en términos de los demás descriptores de la base de datos
 #### Enlaces y archivos
-URLs de recursos relacionados con el instrumento
+URLS de recursos relacionados con el instrumento
 ### Medio
 Objeto que produce sonido y es utilizado para hacer música.
 #### Nombre medio
@@ -193,12 +193,12 @@ Descripción del origen, localización y ámbito de vigencia dede un medio o for
 #### Descriptor libre
 Categoría que agrupa un conjunto de elementos específicos no clasificables en términos de los demás descriptores de la base de datos
 #### Enlaces y archivos
-URLs de recursos relacionados con el medio
+URLS de recursos relacionados con el medio
 ### Sistema
 Conjunto de elementos correlacionados que definen la estructura musical en relación con un aspecto específico (aplica únicamente a recursos de carácter musical).
 #### Nombre sistema
 Denominación comúnmente utilizada para designar el sistema sonoro. (Ejemplos) Sistema de afinación (temperado, no temperado, afinación justa); sistema de organización melódico-armónica-contrapuntística (tonal, modal, interválica libre, serial, politonal, polimodal); Sistemas rítmicos (polirítmia, heterorrítmia, libre, independiente, en compases-compas-); polimétrico, heterométrico;
-#### descripción
+#### Descripción
 Texto que resume de manera abreviada, objetiva y precisa, aspectos como la procedencia, el tipo y las características del sistema sonoro, sin interpretación crítica y sin mención expresa del autor del resumen.
 #### Nombres alternativos
 Otras denominaciones del sistema sonoro asociadas a determinado contexto sociocultural.
@@ -215,7 +215,7 @@ Descripción del origen, localización y ámbito de vigencia de un sistema sonor
 #### Descriptores libres
 Categoría que agrupa un conjunto de elementos específicos no clasificables en términos de los demás descriptores de la base de datos
 #### Enlaces y archivos
-URLs de recursos relacionados con el sistema sonoro
+URLS de recursos relacionados con el sistema sonoro
 ### Materia
 Áreas o campos del conocimiento dentro de los cuales se inscribe o podría relacionarse el recurso.
 #### Nombre materia
@@ -226,14 +226,14 @@ Texto que resume de manera abreviada, objetiva y precisa, aspectos como la proce
 Otras denominaciones de la materia o disciplina asociadas a determinado contexto epistemológico, académico, regional o sociocultural
 #### Materias relacionadas
 Materias o disciplinas que guardan alguna relación (no jerárquica) con la materia actual
-#### padre
+#### Padre
 Materias o disciplinas de las cuales proviene la actual (relación jerárquica)
-#### hijas
+#### Hijas
 Materias o disciplinas que se derivan del actual (relación jerárquica)
 #### Descriptores libres
 Categoría que agrupa un conjunto de elementos específicos no clasificables en términos de los demás descriptores de la base de datos
 #### Enlaces y archivos
-URLs de recursos relacionados con la materia o disciplina
+URLS de recursos relacionados con la materia o disciplina
 ### Género
 Categoría que reúne obras musicales que comparten diversos criterios de afinidad en términos estructurales, de función social o de contexto.
 #### Nombre género
@@ -248,7 +248,7 @@ Géneros o formas musicales que guardan alguna relación (no jerárquica) con el
 Medios sonoros o formatos en los cuales se suele interpretar el género o forma musical
 #### Sistemas asociados
 Sistemas sonoros relacionados con el género o forma musical
-#### idioma
+#### Idioma
 Sistema o sistemas lingüísticos en los que está construido el recurso. Puede referirse a familia lingüística, idioma o dialecto. Por lo tanto no coincide totalmente con el estándar ISO 639-1.
 #### Proyectos asociados
 Proyectos de investigación asociados al género o forma musical
@@ -257,9 +257,9 @@ Descripción del origen, localización y ámbito de vigencia género o forma mus
 #### Descriptores libres
 Categoría que agrupa un conjunto de elementos específicos no clasificables en términos de los demás descriptores de la base de datos
 #### Enlaces y archivos
-URLs de recursos relacionados con el género o forma musical
+URLS de recursos relacionados con el género o forma musical
 ### Diccionario
-#### tabla
+#### Tabla
 Entidad de la base de datos
 #### Campo abreviado
 Abreviatura del nombre del campo
@@ -277,7 +277,7 @@ Texto que resume de manera abreviada, objetiva y precisa, aspectos como la proce
 Otras denominaciones del genero o forma no musical asociadas a determinado contexto sociocultural.
 #### Géneros relacionados
 Géneros o formas no musicales que guardan alguna relación (no jerárquica) con el género actual
-#### padres
+#### Padres
 Géneros o formas no musicales de los cuales proviene el actual (relación jerárquica)
 #### Hijos
 Géneros o formas no musicales que se derivan del actual (relación jerárquica)
@@ -288,5 +288,5 @@ Descripción del origen, localización y ámbito de vigencia del género o forma
 #### Descriptores libres
 Categoría que agrupa un conjunto de elementos específicos no clasificables en términos de los demás descriptores de la base de datos
 #### Enlaces y archivos
-URLs de recursos relacionados con el género o forma no musical
+URLS de recursos relacionados con el género o forma no musical
 
