@@ -69,7 +69,9 @@ Título completo del documento
 Texto que resume de manera abreviada, objetiva y precisa, aspectos como la procedencia, el tipo y el contenido del recurso, sin interpretación crítica y sin mención expresa del autor del resumen.
 #### Diferentes formas de describir un recurso:(RDA Pág 1-7)
 Hay tres formas diferentes de descripción: 
-a) Descripción integral 
+a) Descripción integral
+b) Descripción analítica
+c) Descripción jerárquica 
 #### obrasRelacionadas
 Obras que están incluidas o mencionadas en el recurso
 #### numerosNormalizados
