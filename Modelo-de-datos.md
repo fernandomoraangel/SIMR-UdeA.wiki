@@ -170,6 +170,10 @@ Categoría que describe o agrupa el tipo de elementos principales presentes en e
 Descripción concisa del tipo de relación de posesión que se tiene sobre el fondo documental y documentos que respaldan esa relación
 ### Colección
 Conjunto de elementos pertenecientes a la unidad de información que presenta una unidad temática
+- En descripción de tipo archivístico, acumulación artificial de documentos de cualquier procedencia unidos por la base de cualquier característica común, por ejemplo su procedencia, materia, lengua, soporte, tipo de documento, nombre del coleccionista, que se puede tratar como una unidad con título común a efectos de descripción.
+- En una recopilación publicada de discos de álbum, se denomina a veces colección al contenido. 
+- Los fondos de una unidad que están organizados, catalogados, preservados, almacenados  y a los que se puede acceder, como un archivo o una biblioteca.
+
 #### Nombre colección
 Nombre que identifica unívocamente la colección documental y que fue asignado en el momento de su constitución
 #### Fecha Colección
