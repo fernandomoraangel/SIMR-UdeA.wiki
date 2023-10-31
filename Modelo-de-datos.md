@@ -68,7 +68,7 @@ Es una entidad, tangible o intangible, que recoge el contenido intelectual y/o a
 #### Título
 Título completo del documento
 #### Descripción
-Texto que resume de manera abreviada, objetiva y precisa, aspectos como la procedencia, el tipo y el contenido del recurso, sin interpretación crítica y sin mención expresa del autor del resumen.
+Texto que resume de manera abreviada, objetiva y precisa, aspectos como la procedencia, el tipo y el contenido del recurso, sin interpretación crítica y sin mención expresa del autor del resumen. Se agravan aspectos que no están en otros campos y/o son redundantes
 Diferentes formas de describir un recurso:(RDA Pág 1-7) Hay tres formas diferentes de descripción: 
 ##### a) Descripción integral: 
 Puede utilizarse para describir un recurso como un todo. puede utilizarse para describir cualquiera de los siguientes tipos de recursos:  
