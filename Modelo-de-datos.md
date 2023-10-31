@@ -13,7 +13,7 @@ Se define como una palabra o frase que aparece unida y subordinada al título pr
 #### Descripción
 Texto que resume de manera abreviada, objetiva y precisa, aspectos como la procedencia, el tipo y las características de la obra, sin interpretación crítica y sin mención expresa del autor del resumen.
 #### Tipo
-Medio dentro del cual se expresa una creación.
+Medio dentro del cual se expresa una creación. 
 #### Contenedor
 Indicación que precisa si una determinada obra contiene o no otras obras y cuáles son los títulos de esas obras.
 #### Asiento ligado
@@ -110,7 +110,7 @@ Indicación que precisa si un determinado recurso contiene o no otros recursos
 Datos técnicos relacionados con el origen del recurso.
 #### Tipo
 Descripción de la categoría a la que pertenece el recurso.
-Las categorías de Tipo de medio consignan el tipo o los tipos de soportes utilizados para transmitir el contenido del recurso. Las categorías reflejan, en general, el formato del medio de almacenamiento y alojamiento de un soporte en combinación  con el tipo de dispositivo de intermediación necesario para representar, ver, poner en funcionamiento, etc., el contenido de un recurso. Ejemplos: Música (interpretada): audio, imagen(cartográfica; en movimiento; bidimensional): video **ISBD**
+Las categorías de Tipo de medio consignan el tipo o los tipos de soportes utilizados para transmitir el contenido del recurso. Las categorías reflejan, en general, el formato del medio de almacenamiento y alojamiento de un soporte en combinación  con el tipo de dispositivo de intermediación necesario para representar, ver, poner en funcionamiento, etc., el contenido de un recurso. Ejemplos: Música (interpretada): audio, imagen(cartográfica; en movimiento; bidimensional): video **ISBD**( pág 70)
 #### Anotaciones cartográfico temporales
 Descripción del origen, localización y ámbito de vigencia del recurso en términos cartográficos (geográfico, socio-cultural)  y cronológicos
 #### Materia
