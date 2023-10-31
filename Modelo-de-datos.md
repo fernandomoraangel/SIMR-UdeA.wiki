@@ -103,7 +103,8 @@ Estándar que identifica unívocamente el recurso y sigla que identifica el est�
 #### faceta
 Código alfanumérico interno, propio de la unidad de información, que identifica el recurso
 #### Menciones de responsabilidad
-Actores responsables de la existencia del recurso. Consiste en uno o más nombres, frases o grupos de caracteres relacionados con la identificación y/o función de cualquier persona o entidad corporativa responsable de contribuir en la creación o realización del contenido intelectual o artístico de una obra comprendida en el recurso descrito. **ISBD**
+Actores responsables de la existencia del recurso. Consiste en uno o más nombres, frases o grupos de caracteres relacionados con la identificación y/o función de cualquier persona o entidad corporativa responsable de contribuir en la creación o realización del contenido intelectual o artístico de una obra comprendida en el recurso descrito. Una mención de responsabilidad puede referirse a entidades tales como: 
+- Escritores, compositores, intérpretes, artistas gráficos, coreógrafos, arreglistas, cartógrafos, programadores, investigadores principales, animadores, etc., cuyo trabajo está presente en el recurso. (Complementar)
 #### Contenedor
 Indicación que precisa si un determinado recurso contiene o no otros recursos
 #### Fuente
