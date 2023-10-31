@@ -13,6 +13,7 @@ Se define como una palabra o frase que aparece unida y subordinada al título pr
 #### Descripción
 Texto que resume de manera abreviada, objetiva y precisa, aspectos como la procedencia, el tipo y las características de la obra, sin interpretación crítica y sin mención expresa del autor del resumen.
 #### Tipo
+Medio dentro del cual se expresa una creación.
 #### Contenedor
 Indicación que precisa si una determinada obra contiene o no otras obras y cuáles son los títulos de esas obras.
 #### Asiento ligado
