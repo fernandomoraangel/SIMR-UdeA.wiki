@@ -63,8 +63,7 @@ El nombre de una entidad corporativa o de la primera entidad subordinada cuando 
 #### Contenedor
 Actores que forman parte de una reunión
 ### Recurso
-Elemento tangible que hace parte de la colección y que puede o no contener otros recursos.
-Es una entidad, tangible o intangible, que recoge el contenido intelectual y/o artístico y que está concebida, producida y/o editada como una unidad, constituyendo la base de una descripción bibliográfica única. Los recursos incluyen texto, música, imágenes fijas y en movimiento, gráficos, mapas, grabaciones sonoras y videograbaciones, datos o programas electrónicos, incluyendo los publicados en forma seriada. (ISBD PÁG 361) para nosotros siempre va a ser tangible.
+Elemento tangible o intangible que hace parte de la colección y que puede o no contener otros recursos. Recoge el contenido intelectual y/o artístico y que está concebida, producida y/o editada como una unidad, constituyendo la base de una descripción bibliográfica única. Los recursos incluyen texto, música, imágenes fijas y en movimiento, gráficos, mapas, grabaciones sonoras y videograbaciones, datos o programas electrónicos, incluyendo los publicados en forma seriada. (ISBD PÁG 361).Los recursos contenidos en el Sistema de Información del Fondo de Investigación y Documentación de Músicas Regionales, siempre serán elementos tangibles. 
 #### Título
 Título completo del documento
 #### Descripción
