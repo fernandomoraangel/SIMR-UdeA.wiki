@@ -94,7 +94,6 @@ Cuando se utiliza una descripción analítica, registre los detalles relacionado
 Se usa para describir un recurso que consiste de dos o más partes. Combina tanto una descripción integral del todo como descripciones analíticas de una o más de las partes. Si las partes del recurso se subdividen en sus propias partes, se pueden crear descripciones analíticas esas nuevas subdivisiones.
 Para pautas sobre la presentación de una descripción jerárquica de acuerdo con las especificaciones ISBD para descripciones multinivel, véase el apéndice D(D.1.3).
 Para instrucciones sobre el registro  de relaciones entre obras, expresiones, manifestaciones e ítems, véanse los capítulos 24-28.
-
 #### Obras relacionadas
 Obras que están incluidas o mencionadas en el recurso
 #### Números Normalizados
@@ -109,7 +108,7 @@ Actores responsables de la existencia del recurso. Consiste en uno o más nombre
 #### Contenedor
 Indicación que precisa si un determinado recurso contiene o no otros recursos
 #### Fuente
-Datos técnicos relacionados con el origen del recurso.
+Datos técnicos relacionados con el origen del recurso. El área de publicación, producción, distribución, etc. incluye el lugar de publicación, producción y/o distribución; el nombre del editor, productor, y/o distribuidor, la fecha de publicación, producción y/o distribución, el lugar de impresión o fabricación; el nombre del impresor o fabricante; y la fecha de impresión o fabricación. 
 #### Tipo
 Descripción de la categoría a la que pertenece el recurso.
 Las categorías de Tipo de medio consignan el tipo o los tipos de soportes utilizados para transmitir el contenido del recurso. Las categorías reflejan, en general, el formato del medio de almacenamiento y alojamiento de un soporte en combinación  con el tipo de dispositivo de intermediación necesario para representar, ver, poner en funcionamiento, etc., el contenido de un recurso. Ejemplos: Música (interpretada): audio, imagen(cartográfica; en movimiento; bidimensional): video **ISBD**( pág 70)
