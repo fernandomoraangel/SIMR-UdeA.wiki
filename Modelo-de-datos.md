@@ -109,6 +109,10 @@ Actores responsables de la existencia del recurso. Consiste en uno o más nombre
 Indicación que precisa si un determinado recurso contiene o no otros recursos
 #### Fuente
 Datos técnicos relacionados con el origen del recurso. El área de publicación, producción, distribución, etc. incluye el lugar de publicación, producción y/o distribución; el nombre del editor, productor, y/o distribuidor, la fecha de publicación, producción y/o distribución, el lugar de impresión o fabricación; el nombre del impresor o fabricante; y la fecha de impresión o fabricación. 
+- Lugar de publicación, producción y/o distribución: Es el nombre del lugar asociado en la fuente de información prescrita con el nombre del editor, productor (o con el editor o productor principal en caso de figurar más de un nombre) o distribuidor. Si no consta el nombre de ningún editor, productor o distribuidor, se toma el del lugar donde se editó o distribuyó el recurso.
+- Nombre del editor, productor y/o distribuidor: Corresponde a la persona o entidad corporativa que lleva a cabo la publicación, producción y/o distribución o las actividades de difusión del recurso. 
+- Fecha de publicación, producción y/o distribución: Se dan las fechas de publicación, producción o distribución del recurso.
+Ejemplos: ,1979
 #### Tipo
 Descripción de la categoría a la que pertenece el recurso.
 Las categorías de Tipo de medio consignan el tipo o los tipos de soportes utilizados para transmitir el contenido del recurso. Las categorías reflejan, en general, el formato del medio de almacenamiento y alojamiento de un soporte en combinación  con el tipo de dispositivo de intermediación necesario para representar, ver, poner en funcionamiento, etc., el contenido de un recurso. Ejemplos: Música (interpretada): audio, imagen(cartográfica; en movimiento; bidimensional): video **ISBD**( pág 70)
