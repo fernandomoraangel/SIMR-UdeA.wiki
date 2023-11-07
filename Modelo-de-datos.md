@@ -118,7 +118,8 @@ Ejemplos:
 Cuando una misma fecha se aplica tanto a la publicación o ala producción y distribución como a más de un editor, o productor y distribuidor, se da a continuación del último nombre o mención de función. Ejemplo: - New York: Sterling [etc.]; London: distribuited by Ward Lock,1977. Si la fecha de publicación o producción difiere de la fecha de distribución, cada fecha se da a continuación del nombre o mención de función apropiados.  Ejemplo: - London: Educational Records, 1973; New York: Edcorp [distribuidor],1975. 
 (ISBDN pág 203)
 - Lugar de impresión o fabricación: Se da cuando aparece en el recurso y tanto el lugar de publicación, producción o distribución como el nombre del editor, productor o distribuidor son desconocidos. 
-- Fecha de impresión o fabricación: Puede darse como un elemento a continuación del nombre del impresor o fabricante o por sí sola. En este último caso se añade una palabra o frase breve que ayude a identificar la fecha. Ejemplos: 
+- Fecha de impresión o fabricación: Puede darse como un elemento a continuación del nombre del impresor o fabricante o por sí sola. En este último caso se añade una palabra o frase breve que ayude a identificar la fecha. Ejemplos: -London: Arts Council of Great Britain, 1976 (Twickenham: CTD Printers 1974).  
+
  
 #### Tipo
 Descripción de la categoría a la que pertenece el recurso.
