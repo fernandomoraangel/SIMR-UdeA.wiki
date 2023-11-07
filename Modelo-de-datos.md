@@ -98,8 +98,13 @@ Para instrucciones sobre el registro  de relaciones entre obras, expresiones, ma
 Obras que están incluidas o mencionadas en el recurso
 #### Números Normalizados
 Estándar que identifica unívocamente el recurso y sigla que identifica el estándar universal correspondiente. Los números normalizadas encontrados con más frecuencia, según los tipos de recursos que se encuentran dentro del Fondo de Investigación y Documentación de Músicas Regionales, son:
+- DOI (Digital Object Identifier): Es un código de 16 dígitos que se utiliza para identificar de forma inequívoca un objeto digital, como un artículo de revista, un libro, un archivo de audio o un sitio web, según se define en la norma internacional ISO 26324.
+- ISAN (International Standard Audiovisual Number): Es un código de 12 dígitos que se utiliza para identificar obras audiovisuales como películas, programas de televisión y vídeos musicales, según se define en la norma internacional ISO 15706.
 - ISBN (International Standard Book Number): Es un código de 13 dígitos que identifica de forma unívoca una publicación monográfica y otros materiales impresos, de acuerdo con la definición en la norma internacional ISO 2108.
-- ISSN (International Standard Serial Number):  Es un código de ocho dígitos que se utiliza para identificar publicaciones seriadas, como revistas y periódicos, de acuerdo con la definición en la norma internacional ISO 3297.
+- ISMN (International Standard Music Number): Es un código de 13 dígitos que identifica de manera unívoca una publicación de música notada según se define en la norma internacional ISO 10957.
+- ISRC (International Standard Recording Code): Es un código de 12 dígitos que se utiliza para identificar grabaciones sonoras y videograbaciones de música, de acuerdo a como se definen en la norma internacional ISO 3901.
+- ISSN (International Standard Serial Number): Es un código de 8 dígitos que se utiliza para identificar publicaciones seriadas, como revistas y periódicos, de acuerdo con la definición en la norma internacional ISO 3297.
+- ISWC (International Standard Musical Work Code): Es un código de 12 dígitos que se utiliza para identificar obras musicales, según se define en la norma internacional ISO 15707. 
 #### faceta 
 Código alfanumérico interno, propio de la unidad de información, que identifica el recurso
 #### Menciones de responsabilidad
