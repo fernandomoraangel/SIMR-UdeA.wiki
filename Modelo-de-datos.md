@@ -105,7 +105,7 @@ Estándar que identifica unívocamente el recurso y sigla que identifica el est�
 - ISRC (International Standard Recording Code): Es un código de 12 dígitos que se utiliza para identificar grabaciones sonoras y videograbaciones de música, de acuerdo a como se definen en la norma internacional ISO 3901.
 - ISSN (International Standard Serial Number): Es un código de 8 dígitos que se utiliza para identificar publicaciones seriadas, como revistas y periódicos, de acuerdo con la definición en la norma internacional ISO 3297.
 - ISWC (International Standard Musical Work Code): Es un código de 12 dígitos que se utiliza para identificar obras musicales, según se define en la norma internacional ISO 15707. 
-#### faceta 
+#### Faceta 
 Código alfanumérico interno, propio de la unidad de información, que identifica el recurso
 #### Menciones de responsabilidad
 Actores responsables de la existencia del recurso. Consiste en uno o más nombres, frases o grupos de caracteres relacionados con la identificación y/o función de cualquier persona o entidad corporativa responsable de contribuir en la creación o realización del contenido intelectual o artístico de una obra comprendida en el recurso descrito. Una mención de responsabilidad puede referirse a entidades tales como: 
