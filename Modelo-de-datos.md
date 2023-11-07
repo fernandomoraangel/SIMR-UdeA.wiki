@@ -99,7 +99,7 @@ Obras que están incluidas o mencionadas en el recurso
 #### Números Normalizados
 Estándar que identifica unívocamente el recurso y sigla que identifica el estándar universal correspondiente. Los números normalizadas encontrados con más frecuencia, según los tipos de recursos que se encuentran dentro del Fondo de Investigación y Documentación de Músicas Regionales, son:
 - ISBN (International Standard Book Number): Es un código de 13 dígitos que identifica de forma unívoca una publicación monográfica y otros materiales impresos, de acuerdo con la definición en la norma internacional ISO 2108.
-- ISS (International Standard Serial Number):  Es un código de ocho dígitos que se utiliza para identificar publicaciones seriadas, como revistas y periódicos, de acuerdo con la definición en la norma internacional ISO 3297.
+- ISSN (International Standard Serial Number):  Es un código de ocho dígitos que se utiliza para identificar publicaciones seriadas, como revistas y periódicos, de acuerdo con la definición en la norma internacional ISO 3297.
 #### faceta 
 Código alfanumérico interno, propio de la unidad de información, que identifica el recurso
 #### Menciones de responsabilidad
@@ -114,9 +114,12 @@ Datos técnicos relacionados con el origen del recurso. El área de publicación
 - Fecha de publicación, producción y/o distribución: Se dan las fechas de publicación, producción o distribución del recurso.
 Ejemplos: 
 ,1979 
-,2003
-Cuando una misma fecha se aplica tanto a la publicación o ala producción y distribución como a más de un editor, o productor y distribuidor, se da a continuación del último nombre o mención de función. Ejemplo: - New York: Sterling [etc.]; London: distribuited by Ward Lock,1977.  
+,2003.
+Cuando una misma fecha se aplica tanto a la publicación o ala producción y distribución como a más de un editor, o productor y distribuidor, se da a continuación del último nombre o mención de función. Ejemplo: - New York: Sterling [etc.]; London: distribuited by Ward Lock,1977. Si la fecha de publicación o producción difiere de la fecha de distribución, cada fecha se da a continuación del nombre o mención de función apropiados.  Ejemplo: - London: Educational Records, 1973; New York: Edcorp [distribuidor],1975. 
 (ISBDN pág 203)
+- Lugar de impresión o fabricación: Se da cuando aparece en el recurso y tanto el lugar de publicación, producción o distribución como el nombre del editor, productor o distribuidor son desconocidos. 
+- Fecha de impresión o fabricación: Puede darse como un elemento a continuación del nombre del impresor o fabricante o por sí sola. En este último caso se añade una palabra o frase breve que ayude a identificar la fecha. Ejemplos: 
+ 
 #### Tipo
 Descripción de la categoría a la que pertenece el recurso.
 Las categorías de Tipo de medio consignan el tipo o los tipos de soportes utilizados para transmitir el contenido del recurso. Las categorías reflejan, en general, el formato del medio de almacenamiento y alojamiento de un soporte en combinación  con el tipo de dispositivo de intermediación necesario para representar, ver, poner en funcionamiento, etc., el contenido de un recurso. Ejemplos: Música (interpretada): audio, imagen(cartográfica; en movimiento; bidimensional): video **ISBD**( pág 70)
