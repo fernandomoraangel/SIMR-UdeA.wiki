@@ -145,7 +145,7 @@ El primer elemento del área de descripción física indica el número de unidad
 - Grabaciones múltiples con diferente duración: Se hará constar la duración de cada parte contenida en un documento sin título colectivo y descrita unitariamente, o se hará constar la duración en nota. Ejemplo: 3 casetes, (60 min.;72 min.;58min.) o 3casetes, Nota: Duración: 60.; 72 min.; 58 min.
 - Código de tiempo:(Opcional) se dará el código de tiempo del principio y del final de un archivo de audio como aparezca en la visualización de la máquina grabadora/reproductora. 43m 35 s- 1h 19m 45s. (= 36'10''duración del documento 2 en un casete DAT).
 #### Otras características físicas
-
+Se darán las características en el orden siguiente: Tipo de grabación (para grabaciones sonoras y banda sonora de películas), velocidad de reproducción o proyección(todos los soportes),características de los surcos(cilindros y discos analógicos), configuración de las pistas (banda sonora de películas), número de pistas sonoras (grabaciones sonoras), modo de reproducción (grabaciones sonoras), características del sonido (películas, vídeos, y recursos electrónicos), color (películas, vídeos y recursos electrónicos),características de la grabación y reproducción (grabaciones sonoras).
 #### Material acompañante 
 Recurso que hace parte integral y depende del recurso en referencia.
 #### Mención de serie
