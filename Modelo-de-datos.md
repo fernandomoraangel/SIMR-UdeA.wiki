@@ -57,7 +57,7 @@ Categoría que agrupa un conjunto de elementos específicos no clasificables en 
 #### Anotaciones cartográfico temporales
 Fecha o rango de fechas (año, mes, día) asociados a la obra por distintas razones (composición, grabación, copyright).
 #### Enlaces y archivos
-URLs de recursos relacionados con el actor
+URLS de recursos relacionados con el actor
 #### Nombre corporativo
 El nombre de una entidad corporativa o de la primera entidad subordinada cuando hay alguna presente; el nombre de una jurisdicción bajo la cual se asientan: una entidad corporativa, la sección de una ciudad o el título de una obra; o el nombre de una jurisdicción que corresponde también a una entidad eclesiástica.
 #### Contenedor
@@ -135,8 +135,17 @@ Descripción del origen, localización y ámbito de vigencia del recurso en tér
 #### Idiomas
 Sistema o sistemas lingüísticos en los que está construido el recurso. Puede referirse a familia lingüística, idioma o dialecto. Por lo tanto no coincide totalmente con el estándar ISO 639-1.
 #### Descripción técnica
-Identificación de  parámetros tecnológicos asociados al recurso.
-#### Material acompañante
+Identificación de  parámetros tecnológicos asociados al recurso. En este apartado se hablará específicamente de las grabaciones sonoras en varios soportes tales como: discos, cintas, bobinas de hilo magnético, cilindros, grabaciones sonoras de soporte de películas o videograbaciones, y archivos digitales de radio.(IASA)
+#### Extensión, designación especifica del material y tipo específico se soporte: El primer elemento del área de descripción física indica el número de unidades físicas que constituyen el documento y su denominación.
+- Extensión del documento: La descripción específica del material irá precedida de un número arábigo para indicar el número de unidades físicas que constituyen el documento. Ejemplos: 3 casetes, 4 videocasetes, 2 discos.
+- Tipo de soporte específico: La identificación de un tipo específico de soporte se puede hacer constar como calificativo en el idioma y/o escritura del centro catalogador. Se hará constar entre paréntesis el nombre de una marca comercial o el de un sistema técnico determinado, detrás de la designación específica del material, cuando el uso del documento esté condicionado a esta información. Algunos tipos de soporte son: Beta, Betamax, CD,CD-ROM,DVD, disquete, S-VHS,SVD.
+#### Duración total, duración individualizada formateada y código de tiempo. 
+- Duración: se hará constar el el tiempo de la grabación entre paréntesis. Cuando preceda la designación de tipo de soporte, la duración irá precedida de coma, espacio. a) Si el tiempo de duración consta en el documento se transcribirá tal como aparece. 1 disco (CD, 53 min,28 seg.). b) Si el tiempo de duración no consta en el documento, pero se puede averiguar con facilidad, se hará constar. 1 disco( laca 4 min.) 
+- Grabaciones múltiples con diferente duración: Se hará constar la duración de cada parte contenida en un documento sin título colectivo y descrita unitariamente, o se hará constar la duración en nota. Ejemplo: 3 casetes, (60 min.;72 min.;58min.) o 3casetes, Nota: Duración: 60.; 72 min.; 58 min.
+- Código de tiempo:(Opcional) se dará el código de tiempo del principio y del final de un archivo de audio como aparezca en la visualización de la máquina grabadora/reproductora. 43m 35 s- 1h 19m 45s. (= 36'10''duración del documento 2 en un casete DAT).
+#### Otras características físicas
+
+#### Material acompañante 
 Recurso que hace parte integral y depende del recurso en referencia.
 #### Mención de serie
 Recurso que hace parte integral y depende del recurso en referencia.
@@ -161,7 +170,7 @@ Es el conjunto de documentos reunidos según criterios subjetivos (un tema deter
 #### Procedencia
 Es el conjunto de documentos reunidos según criterios subjetivos (un tema determinado) y que por lo tanto, no conserva una estructura orgánica ni responde al principio de procedencia
 #### Estado
-Descripción del momento del ciclo de vida y propiedades fìsicas actuales de un ejemplar.
+Descripción del momento del ciclo de vida y propiedades físicas actuales de un ejemplar.
 ### Proyecto
 Proyectos de investigación o extensión asociados a un registro
 #### Nombre Proyecto
