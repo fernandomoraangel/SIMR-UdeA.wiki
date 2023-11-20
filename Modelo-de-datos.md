@@ -154,6 +154,7 @@ b) Si el tiempo de duración no consta en el documento, pero se puede averiguar 
   
 **3. Código de tiempo:** (Opcional) se dará el código de tiempo del principio y del final de un archivo de audio como aparezca en la visualización de la máquina grabadora/reproductora. 43m 35 s- 1h 19m 45s. (= 36'10''duración del documento 2 en un casete DAT).
 - **Otras características físicas:**
+  
 Se darán las características en el orden siguiente: 
   
 Tipo de grabación (para grabaciones sonoras y banda sonora de películas) 
