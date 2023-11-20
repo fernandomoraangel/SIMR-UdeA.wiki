@@ -154,7 +154,25 @@ b) Si el tiempo de duración no consta en el documento, pero se puede averiguar 
   
 **3. Código de tiempo:** (Opcional) se dará el código de tiempo del principio y del final de un archivo de audio como aparezca en la visualización de la máquina grabadora/reproductora. 43m 35 s- 1h 19m 45s. (= 36'10''duración del documento 2 en un casete DAT).
 - Otras características físicas
-Se darán las características en el orden siguiente: Tipo de grabación (para grabaciones sonoras y banda sonora de películas), velocidad de reproducción o proyección(todos los soportes),características de los surcos(cilindros y discos analógicos), configuración de las pistas (banda sonora de películas), número de pistas sonoras (grabaciones sonoras), modo de reproducción (grabaciones sonoras), características del sonido (películas, vídeos, y recursos electrónicos), color (películas, vídeos y recursos electrónicos),características de la grabación y reproducción (grabaciones sonoras).
+Se darán las características en el orden siguiente: 
+  
+Tipo de grabación (para grabaciones sonoras y banda sonora de películas) 
+  
+Velocidad de reproducción o proyección(todos los soportes)
+  
+Características de los surcos(cilindros y discos analógicos) 
+  
+Configuración de las pistas (banda sonora de películas) 
+  
+Número de pistas sonoras (grabaciones sonoras) 
+  
+Modo de reproducción (grabaciones sonoras) 
+  
+Características del sonido (películas, vídeos, y recursos electrónicos)
+  
+Color (películas, vídeos y recursos electrónicos)
+  
+Características de la grabación y reproducción (grabaciones sonoras).
 #### Material acompañante 
 Recurso que hace parte integral y depende del recurso en referencia.
 #### Mención de serie
