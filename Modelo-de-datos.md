@@ -5,10 +5,10 @@ Elemento abstracto que hace referencia al resultado de un trabajo creativo que c
 #### Título: (IASA)
 El título propio es el nombre principal de un documento incluyendo cualquier título alternativo, pero excluyendo los títulos paralelos y el subtítulo y/o la información complementario sobre el título.
   
-**Transcripción:** (IASA)
-El título propio se transcribirá exactamente como aparezca en la fuente principal de información, incluyendo acentos, signos diacríticos y erratas, aunque sin atenerse necesariamente a su forma  de puntuación o de utilización de mayúsculas.
-**Títulos paralelos:**(ISBD)
-Un título paralelo consiste en un título en otra lengua o escritura diferente a la del título propiamente dicho y que se presenta como equivalente del título propiamente dicho en las fuentes de información preferidas.
+**Transcripción:** (IASA) El título propio se transcribirá exactamente como aparezca en la fuente principal de información, incluyendo acentos, signos diacríticos y erratas, aunque sin atenerse necesariamente a su forma  de puntuación o de utilización de mayúsculas.
+  
+**Títulos paralelos:**(ISBD)Un título paralelo consiste en un título en otra lengua o escritura diferente a la del título propiamente dicho y que se presenta como equivalente del título propiamente dicho en las fuentes de información preferidas.
+  
 **Subtítulo o información complementaria sobre el título:**
 Se define como una palabra o frase que aparece unida y subordinada al título propio, al título paralelo o a otros títulos, y que califica, explica o complementa el título al que se refiere, o hace alusión a la condición, contenido, etc,del documento. 
 #### Descripción
