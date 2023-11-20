@@ -135,11 +135,9 @@ Descripción del origen, localización y ámbito de vigencia del recurso en tér
 #### Idiomas
 Sistema o sistemas lingüísticos en los que está construido el recurso. Puede referirse a familia lingüística, idioma o dialecto. Por lo tanto no coincide totalmente con el estándar ISO 639-1.
 #### Descripción técnica
-Identificación de  parámetros tecnológicos asociados al recurso. En este apartado se hablará específicamente de las grabaciones sonoras en varios soportes tales como: discos, cintas, bobinas de hilo magnético, cilindros, grabaciones sonoras de soporte de películas o videograbaciones, y archivos digitales de radio.(IASA)  
-Extensión, designación especifica del material y tipo específico se soporte: 
+Identificación de  parámetros tecnológicos asociados al recurso. En este apartado se hablará específicamente de las grabaciones sonoras en varios soportes tales como: discos, cintas, bobinas de hilo magnético, cilindros, grabaciones sonoras de soporte de películas o videograbaciones, y archivos digitales de radio.(IASA)    
+- Extensión, designación especifica del material y tipo específico se soporte: 
 El primer elemento del área de descripción física indica el número de unidades físicas que constituyen el documento y su denominación.
-
-
 1- Extensión del documento: La descripción específica del material irá precedida de un número arábigo para indicar el número de unidades físicas que constituyen el documento. Ejemplos: 3 casetes, 4 videocasetes, 2 discos.
 2-Tipo de soporte específico: La identificación de un tipo específico de soporte se puede hacer constar como calificativo en el idioma y/o escritura del centro catalogador. Se hará constar entre paréntesis el nombre de una marca comercial o el de un sistema técnico determinado, detrás de la designación específica del material, cuando el uso del documento esté condicionado a esta información. Algunos tipos de soporte son: Beta, Betamax, CD,CD-ROM,DVD, disquete, S-VHS,SVD.
 #### Duración total, duración individualizada formateada y código de tiempo. 
