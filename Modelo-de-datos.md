@@ -153,7 +153,7 @@ b) Si el tiempo de duración no consta en el documento, pero se puede averiguar 
 **2. Grabaciones múltiples con diferente duración:** Se hará constar la duración de cada parte contenida en un documento sin título colectivo y descrita unitariamente, o se hará constar la duración en nota. Ejemplo: 3 casetes, (60 min.;72 min.;58min.) o 3casetes, Nota: Duración: 60.; 72 min.; 58 min.
   
 **3. Código de tiempo:** (Opcional) se dará el código de tiempo del principio y del final de un archivo de audio como aparezca en la visualización de la máquina grabadora/reproductora. 43m 35 s- 1h 19m 45s. (= 36'10''duración del documento 2 en un casete DAT).
-- Otras características físicas
+- **Otras características físicas:**
 Se darán las características en el orden siguiente: 
   
 Tipo de grabación (para grabaciones sonoras y banda sonora de películas) 
