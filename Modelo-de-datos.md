@@ -158,7 +158,9 @@ b) Si el tiempo de duración no consta en el documento, pero se puede averiguar 
   
 Se darán las características en el orden siguiente: 
   
-**Tipo de grabación (para grabaciones sonoras y banda sonora de películas):** Se hará constar para discos y cintas el tipo de grabación, es decir, el modo en que el sonido se ha codificado en el documento.
+**Tipo de grabación (para grabaciones sonoras y banda sonora de películas):**  
+  
+**Discos y cintas:** Se hará constar el tipo de grabación, es decir, el modo en que el sonido se ha codificado en el documento. Ejemplo: 
   
 1. Disco (27 min.): digital.
   
@@ -178,7 +180,15 @@ AXD (Grabación analógica, mezcla desconocida, reproducción digital)
   
 DDD (Grabación, mezclas y reproducción digital)
   
-Ejemplo: 1 Casete (DAT,58 MIN) : digital (ADD) 
+Ejemplo: 1 Casete (DAT,58 MIN) : digital (ADD)
+  
+**Banda sonora de película:** Se hará constar el tipo de grabación (por ejemplo, óptica, magnética) o el nombre de un sistema de grabación especial (por ejemplo, Phillips-Miller).
+  
+2 Casetes de banda sonora (105 min.): magnética. 
+  
+3 Carretes de banda sonora (121 min.): óptica.
+  
+3 Carretes de banda sonora (33 min.) Phillips-Miller
   
 Velocidad de reproducción o proyección(todos los soportes)
   
