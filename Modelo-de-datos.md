@@ -190,13 +190,13 @@ Banda sonora de película: Se hará constar el tipo de grabación (por ejemplo, 
   
 3 Carretes de banda sonora (33 min.) Phillips-Miller
   
-**Velocidad de reproducción o proyección (todos los soportes)** Se hará constar la velocidad de reproducción o proyección del documento.
+**Velocidad de reproducción o proyección (todos los soportes):** Se hará constar la velocidad de reproducción o proyección del documento.
   
-Cilindros: Se hará constar la velocidad de reproducción genérica en revoluciones por minuto (rpm).
+**Cilindros:** Se hará constar la velocidad de reproducción genérica en revoluciones por minuto (rpm).
   
 1 Cilindro: 160 rpm.
   
-Discos analógicos: Se hará constar la velocidad de reproducción en rpm. A continuación aparece la velocidad para discos analógicos:
+**Discos analógicos:** Se hará constar la velocidad de reproducción en rpm. A continuación aparece la velocidad para discos analógicos:
   
 16 2/3 rpm
   
@@ -205,9 +205,34 @@ Discos analógicos: Se hará constar la velocidad de reproducción en rpm. A con
 45 rpm
   
 78 rpm 
-
   
-Características de los surcos(cilindros y discos analógicos) 
+**Carretes de cinta magnetofónica y bobinas de hilo magnético:** 
+  
+**Cintas magnetofónicas** Se hará constar la velocidad de reproducción en centímetros por segundo (cm/seg.) Se redondeará la velocidad de reproducción a la cifra más cercana.
+  
+**Bobinas de hilo magnético** La velocidad de reproducción estándar para cintas magnetofónicas es la siguiente:
+  
+4,75 cm/seg.
+  
+9,5 cm/seg. =3 3/4 pps.
+  
+19 cm/seg.(=19,05) = 7 1/2 pps. 
+  
+38 cm/seg.(= 38,1) = 15 pps.
+  
+76 cm/seg.(= 76,2) = 30 pps.
+  
+EJemplos: 
+  
+1 Bobina de hilo magnético: 19 cm/seg. 
+  
+4 Cintas magnetofónicas (80 min) analógico, 76 cm/seg.
+  
+**Soportes de vídeo:** No se hará constar la velocidad de reproducción, en cambio se darán las especificaciones del formato del vídeo en esta área o en nota. Si se requiere más información. Al especificar el formato de vídeo se puede añadir el equipo de reproducción y la velocidad.
+
+ 
+  
+**Características de los surcos(cilindros y discos analógicos):** 
   
 Configuración de las pistas (banda sonora de películas) 
   
