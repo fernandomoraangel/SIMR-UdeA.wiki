@@ -158,9 +158,27 @@ b) Si el tiempo de duración no consta en el documento, pero se puede averiguar 
   
 Se darán las características en el orden siguiente: 
   
-**Tipo de grabación (para grabaciones sonoras y banda sonora de películas):**
+**Tipo de grabación (para grabaciones sonoras y banda sonora de películas):** Se hará constar para discos y cintas el tipo de grabación, es decir, el modo en que el sonido se ha codificado en el documento.
   
-Se hará constar para discos y cintas el tipo de grabación, es decir, el modo en que el sonido se ha codificado en el documento.
+1. Disco (27 min.): digital.
+  
+2. Casetes (56 min.) analógico.
+  
+Opcionalmente, cuando sea posible se calificará con el código SPARS. Estas tres letras creadas por la industria discográfica aparecen a menudo en los CDs e indican la codificación de las tres generaciones de: 1. Grabación; 2. mezcla/proceso; 3. reproducción.  
+  
+A= Analógico. 
+  
+D= Digital.
+  
+X= Desconocido.
+  
+AAA (Grabación, mezclas, y reproducción analógica)
+  
+AXD (Grabación analógica, mezcla desconocida, reproducción digital)
+  
+DDD (Grabación, mezclas y reproducción digital)
+  
+Ejemplo: 1 Casete (DAT,58 MIN) : digital (ADD) 
   
 Velocidad de reproducción o proyección(todos los soportes)
   
