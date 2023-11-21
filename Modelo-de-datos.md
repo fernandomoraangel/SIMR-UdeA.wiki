@@ -158,7 +158,9 @@ b) Si el tiempo de duración no consta en el documento, pero se puede averiguar 
   
 Se darán las características en el orden siguiente: 
   
-Tipo de grabación (para grabaciones sonoras y banda sonora de películas) 
+**Tipo de grabación (para grabaciones sonoras y banda sonora de películas):**
+  
+Se hará constar para discos y cintas el tipo de grabación, es decir, el modo en que el sonido se ha codificado en el documento.
   
 Velocidad de reproducción o proyección(todos los soportes)
   
