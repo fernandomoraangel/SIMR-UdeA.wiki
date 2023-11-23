@@ -145,8 +145,10 @@ El primer elemento del área de descripción física indica el número de unidad
 **2. Tipo de soporte específico:** La identificación de un tipo específico de soporte se puede hacer constar como calificativo en el idioma y/o escritura del centro catalogador. Se hará constar entre paréntesis el nombre de una marca comercial o el de un sistema técnico determinado, detrás de la designación específica del material, cuando el uso del documento esté condicionado a esta información. Algunos tipos de soporte son: Beta, Betamax, CD,CD-ROM,DVD, disquete, S-VHS,SVD.  
   
 **Duración total, duración individualizada formateada y código de tiempo.**
+  
 **1. Duración:** se hará constar el tiempo de la grabación en el formato HH:MM:SS. 
 Tanto si el tiempo de duración consta en el documento como si se puede averiguar con facilidad, se transcribirá tal como aparece. 1 disco (CD, 53 min,28 seg.). 
+  
 **2. Grabaciones múltiples con diferente duración:** Se hará constar la duración de cada parte contenida en un documento sin título colectivo y descrita unitariamente, o se hará constar la duración en nota. Ejemplo: 3 casetes, (60 min.;72 min.;58min.) o 3casetes, Nota: Duración: 60.; 72 min.; 58 min.
   
 **3. Código de tiempo:** (Opcional) se dará el código de tiempo del principio y del final de un archivo de audio como aparezca en la visualización de la máquina grabadora/reproductora. 43m 35 s- 1h 19m 45s. (= 36'10''duración del documento 2 en un casete DAT).
