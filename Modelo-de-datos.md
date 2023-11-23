@@ -140,17 +140,13 @@ Identificación de  parámetros tecnológicos asociados al recurso. En este apar
 - **Extensión, designación especifica del material y tipo específico se soporte:** 
 El primer elemento del área de descripción física indica el número de unidades físicas que constituyen el documento y su denominación. La designación específica del material identifica el tipo de soporte al que el elemento catalogado pertenece; s hace constar en la lengua Y/o escritura del centro catalogador.
   
-**1. Extensión del documento:** La descripción específica del material irá precedida de un número arábigo para indicar el número de unidades físicas que constituyen el documento. Ejemplos: 3 casetes, 4 videocasetes, 2 discos. 
+**1. Extensión del documento:** Número de unidades físicas del soporte, ejemplo, 4 casetes.
   
-**2. Tipo de soporte específico:** La identificación de un tipo específico de soporte se puede hacer constar como calificativo en el idioma y/o escritura del centro catalogador. Se hará constar entre paréntesis el nombre de una marca comercial o el de un sistema técnico determinado, detrás de la designación específica del material, cuando el uso del documento esté condicionado a esta información. Algunos tipos de soporte son: Beta, Betamax, CD,CD-ROM,DVD, disquete, S-VHS,SVD.
--  **Duración total, duración individualizada formateada y código de tiempo.**
+**2. Tipo de soporte específico:** La identificación de un tipo específico de soporte se puede hacer constar como calificativo en el idioma y/o escritura del centro catalogador. Se hará constar entre paréntesis el nombre de una marca comercial o el de un sistema técnico determinado, detrás de la designación específica del material, cuando el uso del documento esté condicionado a esta información. Algunos tipos de soporte son: Beta, Betamax, CD,CD-ROM,DVD, disquete, S-VHS,SVD.  
   
-**1. Duración:** se hará constar el el tiempo de la grabación entre paréntesis. Cuando preceda la designación de tipo de soporte, la duración irá precedida de coma, espacio. 
-  
-a) Si el tiempo de duración consta en el documento se transcribirá tal como aparece. 1 disco (CD, 53 min,28 seg.). 
-  
-b) Si el tiempo de duración no consta en el documento, pero se puede averiguar con facilidad, se hará constar. 1 disco( laca 4 min.) 
-   
+**Duración total, duración individualizada formateada y código de tiempo.**
+**1. Duración:** se hará constar el tiempo de la grabación en el formato HH:MM:SS. 
+Tanto si el tiempo de duración consta en el documento como si se puede averiguar con facilidad, se transcribirá tal como aparece. 1 disco (CD, 53 min,28 seg.). 
 **2. Grabaciones múltiples con diferente duración:** Se hará constar la duración de cada parte contenida en un documento sin título colectivo y descrita unitariamente, o se hará constar la duración en nota. Ejemplo: 3 casetes, (60 min.;72 min.;58min.) o 3casetes, Nota: Duración: 60.; 72 min.; 58 min.
   
 **3. Código de tiempo:** (Opcional) se dará el código de tiempo del principio y del final de un archivo de audio como aparezca en la visualización de la máquina grabadora/reproductora. 43m 35 s- 1h 19m 45s. (= 36'10''duración del documento 2 en un casete DAT).
