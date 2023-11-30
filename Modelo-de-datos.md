@@ -137,34 +137,27 @@ Descripción del origen, localización y ámbito de vigencia del recurso en tér
 Sistema o sistemas lingüísticos en los que está construido el recurso. Puede referirse a familia lingüística, idioma o dialecto. Por lo tanto no coincide totalmente con el estándar ISO 639-1.
 #### Descripción técnica
 Identificación de  parámetros tecnológicos asociados al recurso. En este apartado se hablará específicamente de las grabaciones sonoras en varios soportes tales como: discos, cintas, bobinas de hilo magnético, cilindros, grabaciones sonoras de soporte de películas o videograbaciones, y archivos digitales de radio.(IASA)    
-- **Extensión, designación especifica del material y tipo específico se soporte:** 
-El primer elemento del área de descripción física indica el número de unidades físicas que constituyen el documento y su denominación. La designación específica del material identifica el tipo de soporte al que el elemento catalogado pertenece; s hace constar en la lengua Y/o escritura del centro catalogador.
-  
+
 **1. Extensión del documento:** Número de unidades físicas del soporte, ejemplo, 4 casetes.
   
-**2. Tipo de soporte específico:** La identificación de un tipo específico de soporte se puede hacer constar como calificativo en el idioma y/o escritura del centro catalogador. Se hará constar entre paréntesis el nombre de una marca comercial o el de un sistema técnico determinado, detrás de la designación específica del material, cuando el uso del documento esté condicionado a esta información. Algunos tipos de soporte son: Beta, Betamax, CD,CD-ROM,DVD, disquete, S-VHS,SVD.  
+**2. Tipo de soporte específico:** La identificación de un tipo específico de soporte se puede hacer constar como calificativo en el idioma y/o escritura del centro catalogador. Se hará constar entre paréntesis el nombre de una marca comercial o el de un sistema técnico determinado, detrás de la designación específica del material, cuando el uso del documento esté condicionado a esta información. Algunos tipos de soporte son: Beta, Betamax, CD,CD-ROM,DVD, disquete, S-VHS,SVD, DVD (Play Station Sony).  
   
 **Duración total, duración individualizada formateada y código de tiempo.**
   
 **1. Duración:** se hará constar el tiempo de la grabación en el formato HH:MM:SS. 
-Tanto si el tiempo de duración consta en el documento como si se puede averiguar con facilidad, se transcribirá tal como aparece. 1 disco (CD, 53 min,28 seg.). 
+Tanto si el tiempo de duración consta en el documento como si se puede averiguar con facilidad, se transcribirá. Ejemplo. 00:53:28.
   
-**2. Grabaciones múltiples con diferente duración:** Se hará constar la duración de cada parte contenida en un documento sin título colectivo y descrita unitariamente, o se hará constar la duración en nota. Ejemplo: 3 casetes, (60 min.;72 min.;58min.) o 3casetes, Nota: Duración: 60.; 72 min.; 58 min.
+**2. Grabaciones múltiples con diferente duración:** Se hará constar la duración de cada parte contenida en un documento. Ejemplo: 3 casetes, (00:60:00;00:72:00:;00:58:00. 
   
 **3. Código de tiempo:** (Opcional) se dará el código de tiempo del principio y del final de un archivo de audio como aparezca en la visualización de la máquina grabadora/reproductora. 43m 35 s- 1h 19m 45s. (= 36'10''duración del documento 2 en un casete DAT).
-- **Otras características físicas:**
+
+**Tipo de grabación:** Grabación sonora, banda sonora, audio vídeo.  
   
-Se darán las características en el orden siguiente: 
+Discos y cintas: Se hará constar el tipo de grabación, es decir, el modo en que el sonido se ha codificado en el documento. Ejemplo: CD, disco de pasta, de acetato, cinta de riel abierto, cilindro de cera, casete.
   
-**Tipo de grabación (para grabaciones sonoras y banda sonora de películas):**  
+
   
-Discos y cintas: Se hará constar el tipo de grabación, es decir, el modo en que el sonido se ha codificado en el documento. Ejemplo: 
-  
-1. Disco (27 min.): digital.
-  
-2. Casetes (56 min.) analógico.
-  
-Opcionalmente, cuando sea posible se calificará con el código SPARS. Estas tres letras creadas por la industria discográfica aparecen a menudo en los CDs e indican la codificación de las tres generaciones de: 1. Grabación; 2. mezcla/proceso; 3. reproducción.  
+**Código SPARS:** (Society of Professional Audio Recording Service) estas tres letras creadas por la industria discográfica aparecen a menudo en los CDs e indican la codificación de las tres generaciones de: 1. Grabación; 2. mezcla/proceso; 3. reproducción.  
   
 A= Analógico. 
   
@@ -178,21 +171,11 @@ AXD (Grabación analógica, mezcla desconocida, reproducción digital)
   
 DDD (Grabación, mezclas y reproducción digital)
   
-Ejemplo: 1 Casete (DAT,58 MIN) : digital (ADD)
-  
-Banda sonora de película: Se hará constar el tipo de grabación (por ejemplo, óptica, magnética) o el nombre de un sistema de grabación especial (por ejemplo, Phillips-Miller).
-  
-2 Casetes de banda sonora (105 min.): magnética. 
-  
-3 Carretes de banda sonora (121 min.): óptica.
-  
-3 Carretes de banda sonora (33 min.) Phillips-Miller
-  
 **Velocidad de reproducción o proyección (todos los soportes):** Se hará constar la velocidad de reproducción o proyección del documento.
   
 Cilindros: Se hará constar la velocidad de reproducción genérica en revoluciones por minuto (rpm).
   
-1 Cilindro: 160 rpm.
+160 rpm.
   
 Discos analógicos: Se hará constar la velocidad de reproducción en rpm. A continuación aparece la velocidad para discos analógicos:
   
@@ -208,7 +191,7 @@ Carretes de cinta magnetofónica y bobinas de hilo magnético:
   
 Cintas magnetofónicas Se hará constar la velocidad de reproducción en centímetros por segundo (cm/seg.) Se redondeará la velocidad de reproducción a la cifra más cercana.
   
-Bobinas de hilo magnético La velocidad de reproducción estándar para cintas magnetofónicas es la siguiente:
+Bobinas de hilo magnético: La velocidad de reproducción estándar para cintas magnetofónicas es la siguiente:
   
 4,75 cm/seg.
   
@@ -220,20 +203,17 @@ Bobinas de hilo magnético La velocidad de reproducción estándar para cintas m
   
 76 cm/seg.(= 76,2) = 30 pps.
   
-EJemplos: 
+Ejemplos: 
   
 1 Bobina de hilo magnético: 19 cm/seg. 
   
-4 Cintas magnetofónicas (80 min) analógico, 76 cm/seg.
+4 Cintas magnetofónicas (80 min) analógico, 7,6 cm/seg.
   
-Soportes de vídeo: No se hará constar la velocidad de reproducción, en cambio se darán las especificaciones del formato del vídeo en esta área o en nota. Si se requiere más información. Al especificar el formato de vídeo se puede añadir el equipo de reproducción y la velocidad.
-
+Soportes de vídeo: No se hará constar la velocidad de reproducción, en cambio se darán las especificaciones del formato del vídeo. 
  
   
-**Características de los surcos(cilindros y discos analógicos):** ??
-  
-**Configuración de las pistas (banda sonora de películas)**?? 
-  
+**Características de los surcos(cilindros y discos analógicos):** ??si
+
 **Cantidad de pistas de audio:**
   
 Si se puede determinar fácilmente, para cartuchos, casetes y cintas  magnetofónicas, se hará constar el número de pistas, ejemplo: Un rollo sonoro (100 min): 19cm/s, 2 pistas. 
