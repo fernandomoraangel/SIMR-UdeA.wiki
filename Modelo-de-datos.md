@@ -257,6 +257,24 @@ Mono, estéreo, estéreo binatural, joint estéreo(para un archivo de datos redu
 Se harán constar las abreviaturas col. o bl. y n ., para indicar si un documento está en color o en blanco y negro. Para la impresión en sepia (películas y videograbaciones), se usará bl. y n. Para recursos electrónicos monocromos (por ejemplo blanco, verde o ámbar fluorescente sobre un fondo oscuro), se indicará con la abreviatura bl. y n. Se hará una mención sucinta para indicar que un documento es una combinación de color y blanco y negro, o alternativamente  se hará una nota(véase 7.B.14.1). Ejemplo: 1 disco (CD-ROOM): son.,col. Un videocasete (VHS 37 min): son.,bl y n. 
   
 **Características de la grabación y reproducción (grabaciones sonoras)**.??
+  
+**Dimensiones físicas**
+  
+Se harán constar las dimensiones del documento. Se preferirán las medidas basadas en el sistema métrico decimal a otros sistemas de medición. Si el documento consta de más de una unidad física, y difieren ene el tamaño, se harán constar la medida de la menor y la de la mayor, separadas por un guion. Opcionalmente, si el documento está contenido en un envase, se nombrará el tipo de envase y se darán sus dimensiones a continuación de las medidas del documento.
+- Cilindros: Se harán constar las dimensiones cuando difieran en 0,1 centímetros de las siguientes medidas normalizadas. Se harán constar las dimensiones en este orden: diámetro exterior, diámetros interiores tomados en el borde y en la zona pre-surcos, y la longitud.
+  
+5,5 cm Diámetro exterior
+  
+4,7 cm Diámetro interior borde (se refiere al extremo del diámetro interior más ancho)
+  
+4,4 cm Diámetro interior de la zona de pre-surcos (se refiere al área entre el borde del cilindro y la zona grabada; puede ser: cóncava, convexa, plana, rebajada, etc.
+  
+1 cilindro:160 rpm, microsurco; 5,5 cm x (4,7-4,4 cm) x10,6 cm.
+  
+1 cilindro:160 rpm, surco ancho;12,5cm x (11,2-10,8 cm) 11,7 cm.
+- Discos: 
+  
+10,5-10,8 cm Longitud
 #### Material acompañante 
 Recurso que hace parte integral y depende del recurso en referencia.
 #### Mención de serie
