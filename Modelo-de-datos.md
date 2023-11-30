@@ -269,12 +269,45 @@ Se harán constar las dimensiones del documento. Se preferirán las medidas basa
   
 4,4 cm Diámetro interior de la zona de pre-surcos (se refiere al área entre el borde del cilindro y la zona grabada; puede ser: cóncava, convexa, plana, rebajada, etc.
   
+10,5-10,8 cm Longitud
+  
 1 cilindro:160 rpm, microsurco; 5,5 cm x (4,7-4,4 cm) x10,6 cm.
   
 1 cilindro:160 rpm, surco ancho;12,5cm x (11,2-10,8 cm) 11,7 cm.
 - Discos: 
   
-10,5-10,8 cm Longitud
+Se harán constar las dimensiones del diámetro del disco. Existe gran variedad de  medidas, las más frecuentes son: 
+  
+8 cm 
+  
+12 cm
+  
+17 cm
+  
+20 cm
+  
+25 cm
+  
+30 cm
+  
+41 cm
+  
+Ejemplos: 1 disco (50 min., 35 seg.): estéreo, 33 1/3 rpm; 30 cm.
+  
+2 discos (laca, 3 min., 20 seg., 2 min., 59 seg .): mono, 78 rpm,25 
+- Cintas magnetofónicas y bobinas de hilo magnético:
+  
+Se hará constar el diámetro de los carretes de cinta magnetofónica o de las bobinas de hilo magnético. Se dará la anchura de la cinta en el carrete si es diferente a la normalizada (1/4 de pulgada= 0,6 cm).
+  
+Ejemplos: 1 carrete de cinta magnetofónica (22 min.): 9,5 cm/seg: estéreo; 18 cm , cinta 0,3 cm.
+  
+1 carrete de cinta magnetofónica (28 min.): digital, 19 cm/seg.24 pistas; 20 cm, cinta  1,2 cm.
+- Cartuchos: 
+  
+
+
+  
+
 #### Material acompañante 
 Recurso que hace parte integral y depende del recurso en referencia.
 #### Mención de serie
