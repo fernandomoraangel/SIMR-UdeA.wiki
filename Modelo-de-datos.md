@@ -190,11 +190,11 @@ Banda sonora de película: Se hará constar el tipo de grabación (por ejemplo, 
   
 **Velocidad de reproducción o proyección (todos los soportes):** Se hará constar la velocidad de reproducción o proyección del documento.
   
-**Cilindros:** Se hará constar la velocidad de reproducción genérica en revoluciones por minuto (rpm).
+Cilindros: Se hará constar la velocidad de reproducción genérica en revoluciones por minuto (rpm).
   
 1 Cilindro: 160 rpm.
   
-**Discos analógicos:** Se hará constar la velocidad de reproducción en rpm. A continuación aparece la velocidad para discos analógicos:
+Discos analógicos: Se hará constar la velocidad de reproducción en rpm. A continuación aparece la velocidad para discos analógicos:
   
 16 2/3 rpm
   
@@ -204,11 +204,11 @@ Banda sonora de película: Se hará constar el tipo de grabación (por ejemplo, 
   
 78 rpm 
   
-**Carretes de cinta magnetofónica y bobinas de hilo magnético:** 
+Carretes de cinta magnetofónica y bobinas de hilo magnético: 
   
-**Cintas magnetofónicas** Se hará constar la velocidad de reproducción en centímetros por segundo (cm/seg.) Se redondeará la velocidad de reproducción a la cifra más cercana.
+Cintas magnetofónicas Se hará constar la velocidad de reproducción en centímetros por segundo (cm/seg.) Se redondeará la velocidad de reproducción a la cifra más cercana.
   
-**Bobinas de hilo magnético** La velocidad de reproducción estándar para cintas magnetofónicas es la siguiente:
+Bobinas de hilo magnético La velocidad de reproducción estándar para cintas magnetofónicas es la siguiente:
   
 4,75 cm/seg.
   
@@ -226,21 +226,29 @@ EJemplos:
   
 4 Cintas magnetofónicas (80 min) analógico, 76 cm/seg.
   
-**Soportes de vídeo:** No se hará constar la velocidad de reproducción, en cambio se darán las especificaciones del formato del vídeo en esta área o en nota. Si se requiere más información. Al especificar el formato de vídeo se puede añadir el equipo de reproducción y la velocidad.
+Soportes de vídeo: No se hará constar la velocidad de reproducción, en cambio se darán las especificaciones del formato del vídeo en esta área o en nota. Si se requiere más información. Al especificar el formato de vídeo se puede añadir el equipo de reproducción y la velocidad.
 
  
   
-**Características de los surcos(cilindros y discos analógicos):** 
+***Características de los surcos(cilindros y discos analógicos):** ??
   
-Configuración de las pistas (banda sonora de películas) 
+**Configuración de las pistas (banda sonora de películas)**?? 
   
-Número de pistas sonoras (grabaciones sonoras) 
+**Cantidad de pistas de audio**Si se puede determinar fácilmente, para cartuchos, casetes y cintas  magnetofónicas, se hará constar el número de pistas, ejemplo: Un rollo sonoro (100 min): 19cm/s, 2 pistas. 
   
-Modo de reproducción (grabaciones sonoras) 
+**Número de canales sonoros (grabaciones sonoras)** Se hará constar el número de canales de sonido si la información se puede conseguir fácilmente, usando uno o más de los siguientes términos: 
   
-Características del sonido (películas, vídeos, y recursos electrónicos)
+Mono, estéreo, estéreo binatural, joint estéreo(para un archivo de datos reducido), cuadrafónico, sonido envolvente. 
   
-Color (películas, vídeos y recursos electrónicos)
+1 disco (42 min): analógico, 33rpm,estéreo.
+  
+2 casetes (DAT,5 min,7 min.): estéreo.
+  
+**Modo de reproducción (grabaciones sonoras)**?? 
+  
+**Características del sonido (películas, vídeos, y recursos electrónicos)**??
+  
+**Características del Color (películas, vídeos y recursos electrónicos)** Se harán constar las abreviaturas col. o bl. y n ., para indicar si un documento está en color o en blanco y negro. Para la impresión en sepia (películas y videograbaciones), se usará bl. y n. Para recursos electrónicos monocromos (por ejemplo blanco, verde o ámbar fluorescente sobre un fondo oscuro), se indicará con la abreviatura bl. y n. Se hará una mención sucinta para indicar que un documento es una combinación de color y blanco y negro, o alternativamente  se hará una nota(véase 7.B.14.1). Ejemplo: 1 disco (CD-ROOM): son.,col. Un videocasete (VHS 37 min): son.,bl y n. 
   
 Características de la grabación y reproducción (grabaciones sonoras).
 #### Material acompañante 
