@@ -256,7 +256,7 @@ Mono, estéreo, estéreo binatural, joint estéreo(para un archivo de datos redu
   
 Se harán constar las abreviaturas col. o bl. y n ., para indicar si un documento está en color o en blanco y negro. Para la impresión en sepia (películas y videograbaciones), se usará bl. y n. Para recursos electrónicos monocromos (por ejemplo blanco, verde o ámbar fluorescente sobre un fondo oscuro), se indicará con la abreviatura bl. y n. Se hará una mención sucinta para indicar que un documento es una combinación de color y blanco y negro, o alternativamente  se hará una nota(véase 7.B.14.1). Ejemplo: 1 disco (CD-ROOM): son.,col. Un videocasete (VHS 37 min): son.,bl y n. 
   
-**Características de la grabación y reproducción (grabaciones sonoras)**.
+**Características de la grabación y reproducción (grabaciones sonoras)**.??
 #### Material acompañante 
 Recurso que hace parte integral y depende del recurso en referencia.
 #### Mención de serie
