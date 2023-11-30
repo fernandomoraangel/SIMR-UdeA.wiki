@@ -302,7 +302,15 @@ Se hará constar el diámetro de los carretes de cinta magnetofónica o de las b
 Ejemplos: 1 carrete de cinta magnetofónica (22 min.): 9,5 cm/seg: estéreo; 18 cm , cinta 0,3 cm.
   
 1 carrete de cinta magnetofónica (28 min.): digital, 19 cm/seg.24 pistas; 20 cm, cinta  1,2 cm.
-- Cartuchos: 
+- Cartuchos: Se harán constar las dimensiones de un cartucho si son diferentes a las normalizadas (5 1/4x 3 7/8 pulgadas=13,3x 98cm). Se dará el ancho de la cinta si es diferente  a la anchura normalizada (1/4 de pulgada=0,6cm).
+  
+Ejemplos: 1 cartucho (35 min.):9,5cm/seg: mono; 18,5x9 cm, cinta 1 cm.
+  
+1 cartucho (33 min.):9,5cm/seg:estéreo.
+  
+Casetes: Se harán constar las dimensiones de un casete si son diferentes  de las normalizadas(casete analógica: 3 7/8x 2 1/2 pulgadas =9,8x 6,3 cm; DAT 2 7/8 por 2 1/8 pulgada= 7,2X 5,4 cm) Se dará la anchura si es diferente a la normalizada (1/8 de pulgada= 3,2 mm para casetes analógicas y cintas DAT)
+  
+
   
 
 
