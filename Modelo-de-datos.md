@@ -230,13 +230,17 @@ Soportes de vídeo: No se hará constar la velocidad de reproducción, en cambio
 
  
   
-***Características de los surcos(cilindros y discos analógicos):** ??
+**Características de los surcos(cilindros y discos analógicos):** ??
   
 **Configuración de las pistas (banda sonora de películas)**?? 
   
-**Cantidad de pistas de audio**Si se puede determinar fácilmente, para cartuchos, casetes y cintas  magnetofónicas, se hará constar el número de pistas, ejemplo: Un rollo sonoro (100 min): 19cm/s, 2 pistas. 
+**Cantidad de pistas de audio:**
   
-**Número de canales sonoros (grabaciones sonoras)** Se hará constar el número de canales de sonido si la información se puede conseguir fácilmente, usando uno o más de los siguientes términos: 
+Si se puede determinar fácilmente, para cartuchos, casetes y cintas  magnetofónicas, se hará constar el número de pistas, ejemplo: Un rollo sonoro (100 min): 19cm/s, 2 pistas. 
+  
+**Número de canales sonoros (grabaciones sonoras):** 
+  
+Se hará constar el número de canales de sonido si la información se puede conseguir fácilmente, usando uno o más de los siguientes términos: 
   
 Mono, estéreo, estéreo binatural, joint estéreo(para un archivo de datos reducido), cuadrafónico, sonido envolvente. 
   
@@ -248,7 +252,9 @@ Mono, estéreo, estéreo binatural, joint estéreo(para un archivo de datos redu
   
 **Características del sonido (películas, vídeos, y recursos electrónicos)**??
   
-**Características del Color (películas, vídeos y recursos electrónicos)** Se harán constar las abreviaturas col. o bl. y n ., para indicar si un documento está en color o en blanco y negro. Para la impresión en sepia (películas y videograbaciones), se usará bl. y n. Para recursos electrónicos monocromos (por ejemplo blanco, verde o ámbar fluorescente sobre un fondo oscuro), se indicará con la abreviatura bl. y n. Se hará una mención sucinta para indicar que un documento es una combinación de color y blanco y negro, o alternativamente  se hará una nota(véase 7.B.14.1). Ejemplo: 1 disco (CD-ROOM): son.,col. Un videocasete (VHS 37 min): son.,bl y n. 
+**Características del Color (películas, vídeos y recursos electrónicos):** 
+  
+Se harán constar las abreviaturas col. o bl. y n ., para indicar si un documento está en color o en blanco y negro. Para la impresión en sepia (películas y videograbaciones), se usará bl. y n. Para recursos electrónicos monocromos (por ejemplo blanco, verde o ámbar fluorescente sobre un fondo oscuro), se indicará con la abreviatura bl. y n. Se hará una mención sucinta para indicar que un documento es una combinación de color y blanco y negro, o alternativamente  se hará una nota(véase 7.B.14.1). Ejemplo: 1 disco (CD-ROOM): son.,col. Un videocasete (VHS 37 min): son.,bl y n. 
   
 Características de la grabación y reproducción (grabaciones sonoras).
 #### Material acompañante 
