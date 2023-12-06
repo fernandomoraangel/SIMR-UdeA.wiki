@@ -212,7 +212,14 @@ Ejemplos:
 Soportes de vídeo: No se hará constar la velocidad de reproducción, en cambio se darán las especificaciones del formato del vídeo. 
  
   
-**Características de los surcos(cilindros y discos analógicos):** ??si
+**Características de los surcos(cilindros y discos analógicos):**
+  
+Opcionalmente, para los cilindros, se dará una de las siguientes características: surco ancho (100 surcos por pulgada; por ejemplo los cilindros de Edison de 2 minutos de duración), microsurco (200 surcos por pulgada; por ejemplo los cilindros de Edison de 4 minutos de duración), y otros.
+  
+1 cilindro: 160 rpm, microsurco. 
+  
+Se harán constar las características de los surcos de un disco analógico, si no son las normalizadas para este tipo de disco. Ejemplo: 1 disco (10 min.): analógico,78 rpm, microsurco.
+
 
 **Cantidad de pistas de audio:**
   
@@ -230,7 +237,11 @@ Mono, estéreo, estéreo binatural, joint estéreo(para un archivo de datos redu
   
 **Modo de reproducción (grabaciones sonoras)**?? 
   
-**Características del sonido (películas, vídeos, y recursos electrónicos)**??
+**Características del sonido (películas, vídeos, y recursos electrónicos)**
+  
+Se hará constar la abreviatura son. (sonoro) o la palabra muda para indicar la presencia o ausencia de sonido. Se dará la descripción de las características precisas del sonido en nota, por ejemplo, estéreo. Ejemplo: 1 videocasete (VHS,52 min.): muda. Opcionalmente, se incluirá la descripción de las características precisas de sonido, entre paréntesis, a continuación de la abreviatura son.
+Ejemplo: 1 videocasete (BETA SECAM,56 min): son. (estéreo).
+
   
 **Características del Color (películas, vídeos y recursos electrónicos):** 
   
