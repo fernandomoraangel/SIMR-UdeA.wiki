@@ -231,21 +231,13 @@ Se hará constar el número de canales de sonido si la información se puede con
   
 Mono, estéreo, estéreo binatural, joint estéreo(para un archivo de datos reducido), cuadrafónico, sonido envolvente. 
   
-1 disco (42 min): analógico, 33rpm,estéreo.
-  
-2 casetes (DAT,5 min,7 min.): estéreo.
-  
-**Modo de reproducción (grabaciones sonoras)**?? 
-  
 **Características del sonido (películas, vídeos, y recursos electrónicos)**
   
-Se hará constar la abreviatura son. (sonoro) o la palabra muda para indicar la presencia o ausencia de sonido. Se dará la descripción de las características precisas del sonido en nota, por ejemplo, estéreo. Ejemplo: 1 videocasete (VHS,52 min.): muda. Opcionalmente, se incluirá la descripción de las características precisas de sonido, entre paréntesis, a continuación de la abreviatura son.
-Ejemplo: 1 videocasete (BETA SECAM,56 min): son. (estéreo).
+Se hará constar la abreviatura son. (sonoro) o la palabra muda para indicar la presencia o ausencia de sonido. 
 
-  
 **Características del Color (películas, vídeos y recursos electrónicos):** 
   
-Se harán constar las abreviaturas col. o bl. y n ., para indicar si un documento está en color o en blanco y negro. Para la impresión en sepia (películas y videograbaciones), se usará bl. y n. Para recursos electrónicos monocromos (por ejemplo blanco, verde o ámbar fluorescente sobre un fondo oscuro), se indicará con la abreviatura bl. y n. Se hará una mención sucinta para indicar que un documento es una combinación de color y blanco y negro, o alternativamente  se hará una nota(véase 7.B.14.1). Ejemplo: 1 disco (CD-ROOM): son.,col. Un videocasete (VHS 37 min): son.,bl y n. 
+Se harán constar si el documento es en color, en blanco y negro o utiliza otro tipo de características de color.
   
 **Características de la grabación y reproducción (grabaciones sonoras)**
   
