@@ -247,7 +247,11 @@ Ejemplo: 1 videocasete (BETA SECAM,56 min): son. (estéreo).
   
 Se harán constar las abreviaturas col. o bl. y n ., para indicar si un documento está en color o en blanco y negro. Para la impresión en sepia (películas y videograbaciones), se usará bl. y n. Para recursos electrónicos monocromos (por ejemplo blanco, verde o ámbar fluorescente sobre un fondo oscuro), se indicará con la abreviatura bl. y n. Se hará una mención sucinta para indicar que un documento es una combinación de color y blanco y negro, o alternativamente  se hará una nota(véase 7.B.14.1). Ejemplo: 1 disco (CD-ROOM): son.,col. Un videocasete (VHS 37 min): son.,bl y n. 
   
-**Características de la grabación y reproducción (grabaciones sonoras)**.??
+**Características de la grabación y reproducción (grabaciones sonoras)**
+  
+Opcionalmente se indicarán las características de grabación y reproducción que se conozcan (por ejemplo, procesado con Dolby, NAB estándar). Se hará constar cualquier información sobre reducción de ruido, énfasis, frecuencia, cuantificación (número de bits), reducción de la velocidad de transferencia de los bits, y formato del fichero. Téngase en cuenta que los tres últimos de refieren a contenidos digitales y se puede aplicar también a multimedia y a otras grabaciones sonoras. Ejemplo: 2 casetes (88min.): analógico, estéreo, 4 pistas, procesada con Dolby, NAB estándar.
+  
+Nota: Reducción del ruido: Dolby B.
   
 **Dimensiones físicas**
   
