@@ -297,19 +297,61 @@ Se hará constar el diámetro de los carretes de cinta magnetofónica o de las b
 Ejemplos: 1 carrete de cinta magnetofónica (22 min.): 9,5 cm/seg: estéreo; 18 cm , cinta 0,3 cm.
   
 1 carrete de cinta magnetofónica (28 min.): digital, 19 cm/seg.24 pistas; 20 cm, cinta  1,2 cm.
-- Cartuchos: Se harán constar las dimensiones de un cartucho si son diferentes a las normalizadas (5 1/4x 3 7/8 pulgadas=13,3x 98cm). Se dará el ancho de la cinta si es diferente  a la anchura normalizada (1/4 de pulgada=0,6cm).
+- Cartuchos: 
+  
+Se harán constar las dimensiones de un cartucho si son diferentes a las normalizadas (5 1/4x 3 7/8 pulgadas=13,3x 98cm). Se dará el ancho de la cinta si es diferente  a la anchura normalizada (1/4 de pulgada=0,6cm).
   
 Ejemplos: 1 cartucho (35 min.):9,5cm/seg: mono; 18,5x9 cm, cinta 1 cm.
   
 1 cartucho (33 min.):9,5cm/seg:estéreo.
   
-Casetes: Se harán constar las dimensiones de un casete si son diferentes  de las normalizadas(casete analógica: 3 7/8x 2 1/2 pulgadas =9,8x 6,3 cm; DAT 2 7/8 por 2 1/8 pulgada= 7,2X 5,4 cm) Se dará la anchura si es diferente a la normalizada (1/8 de pulgada= 3,2 mm para casetes analógicas y cintas DAT)
+- Casetes: 
   
-
+Se harán constar las dimensiones de un casete si son diferentes  de las normalizadas(casete analógica: 3 7/8x 2 1/2 pulgadas =9,8x 6,3 cm; DAT: 2 7/8 por 2 1/8 pulgada= 7,2X 5,4 cm) Se dará la anchura de la cinta si es diferente de la normalizada (1/8 de pulgada= 3,2 mm para casetes analógicas y cintas DAT). Ejemplos:
   
-
-
+1 casete (60 min.): analógica, mono; 18,5x 9 cm, cinta 0,6 cm.
   
+2 casetes (DAT,45 min.,42 min.). estéreo. 
+- Videocasetes, videocartuchos, y videocintas:
+  
+No se harán constar las dimensiones del envase, o el diámetro del rollo. En su lugar se dará la anchura de la cinta en pulgadas o milímetros. También se dará el formato específico del vídeo , en esta área o en nota, para tenerlo en cuenta en la selección del equipo de reproducción. Ejemplos:
+  
+1 videocasete (VHS,97 min.): son., col.;13 mm.
+  
+1 videocasete (U-matic,75 min.): son., bl. y n.; 26 mm.
+- Videodiscos: 
+  
+Se hará constar el diámetro del videodisco. Ejemplo. 1 videodisco (80 min.) son.,col.;30 cm.
+- Películas y bandas sonoras de películas:
+  
+Se hará constar la anchura de la película o banda sonora de la película en milímetros. A continuación se dan los formatos más frecuentes. Cuando la anchura de la cinta sea de 8 mm se especificará si es simple, estándar, super o Maurer.
+  
+8 mm
+  
+15 mm
+  
+16 mm 
+  
+17,5 mm
+  
+35 mm
+  
+70 mm
+  
+Ejemplos:
+  
+3 carretes de banda sonora de película (92 min.): óptico; 17,5mm.
+  
+1 bobina  de película (20 min.): muda, bl. y n.; 9 cm.
+- Recursos electrónicos (recursos de acceso local) 
+  
+Se hará constar el diámetro de disquetes, discos o carretes; la longitud del frente de un cartucho; la longitud y altura de un casete cuando las medidas sean diferentes a las normalizadas (10 x 7 cm) y la anchura de la cinta cuando sea diferente a la anchura normalizada (4 cm). Ejemplos:
+  
+1 disco (CD-ROOM): son ., col.; 8 cm.
+  
+1 disquete: bl. y n. ; 9 cm.
+   
+
 
 #### Material acompañante 
 Recurso que hace parte integral y depende del recurso en referencia.
