@@ -6,7 +6,7 @@
 -Para iniciar sesión en el sistema de información debe dirigirse a la parte inferior de la página de inicio.
 ![image](https://github.com/fernandomoraangel/simr/assets/147215781/897d3a15-a13e-4c57-80fd-df21e8f4846d)
 
--Si ya tiene un usuario, ingresar con los datos respectivos.
+-Si ya tiene un usuario creado anteriormente, ingrese con los datos respectivos.
 ![image](https://github.com/fernandomoraangel/simr/assets/147215781/5ecf658f-dcfd-411d-8022-2ffe62767653)
 
 -En caso tal de no tener un usuario, crearlo ingresando los datos requeridos y al final dar click en el botón "Crear cuenta".
