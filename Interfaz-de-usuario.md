@@ -35,19 +35,15 @@
 
 ![image](https://github.com/fernandomoraangel/simr/assets/147215781/e2a799fd-adec-4282-9574-97e069ceca95)
  
-6. Luego de realizar el paso anterior, se visualizará la información creada con las opciones de editar dicha información o eliminarla.
+6. Luego de realizar el paso anterior, se visualizará la información creada con las opciones de editar dicha información o eliminarla. Si se quiere modificar la información, seleccionar el ícono del lápiz, de lo contrario, dar click en la "X".
 
 ![image](https://github.com/fernandomoraangel/simr/assets/147215781/7b8e7249-861a-471a-a172-6588b11b4df9)
 
-7. Si se quiere modificar la información, seleccionar el ícono del lápiz, de lo contrario, dar click en la "X".
-
-![image](https://github.com/fernandomoraangel/simr/assets/147215781/add8bcd2-a97f-4145-b92e-14d38c2ed019)
-
-8. Para eliminar el registro, seleccionar la opción confirmar, o de lo contrario, la opción "cancelar".
+7. Para eliminar el registro, seleccionar la opción confirmar, o de lo contrario, la opción "cancelar".
 
 ![image](https://github.com/fernandomoraangel/simr/assets/147215781/e3fad6b7-40f0-410d-b6bb-15049309e883)
 
-9. Una vez eliminado el registro, aparecerá el siguiente aviso.
+8. Una vez eliminado el registro, aparecerá el siguiente aviso.
 
 ![image](https://github.com/fernandomoraangel/simr/assets/147215781/6e8fa0b2-7e55-4f30-bfd6-a62714e6ea6f)
  
