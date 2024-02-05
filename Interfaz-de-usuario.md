@@ -16,6 +16,7 @@
 ![image](https://github.com/fernandomoraangel/simr/assets/147215781/0b1b399e-fdb0-477b-9876-e4471ae8702d)
 ## Creación de registros.
 1. Para crear un elemento, primero debe elegir en la barra ¿? el elemento a crear.
+
 ![image](https://github.com/fernandomoraangel/simr/assets/147215781/c9dfb158-1ab0-4951-a1b3-31d13b2c6776)
 
 2. Una vez situado sobre el elemento a crear, seleccionar la opción "crear" del respectivo elemento.
@@ -31,7 +32,6 @@
 ![image](https://github.com/fernandomoraangel/simr/assets/147215781/f5af35d2-f21d-4373-8c12-3570bbd3e7e0)
 
 5. Luego de realizar el paso anterior, se visualizará la información creada con las opciones de editar dicha información o eliminarla.
-
 
 ![image](https://github.com/fernandomoraangel/simr/assets/147215781/1299576a-6cf9-41e0-8e8e-873f7b2e2e1a)
 
