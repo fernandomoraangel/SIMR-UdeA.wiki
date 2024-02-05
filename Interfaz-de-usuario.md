@@ -27,34 +27,30 @@
 
 ![image](https://github.com/fernandomoraangel/simr/assets/147215781/10c3efd8-3cba-475c-b949-5f6fa6e8bb3a)
 
-4.  Este ícono despliega pestañas en las que se puede agregar información complementaria, por ejemplo, el nombre y el rol que cumple un actor dentro de un proyecto determinado.  
+4.  Este ícono despliega pestañas en las que se puede agregar información complementaria, por ejemplo, el nombre y el rol que cumple un actor dentro de un proyecto determinado.
 
-![image](https://github.com/fernandomoraangel/simr/assets/147215781/406ecd96-5fec-49f0-b84e-8bc979aca60d)
+![image](https://github.com/fernandomoraangel/simr/assets/147215781/b865f6ee-cf95-482a-8b99-6d6ef0fed199)
+  
+5. Una vez ingresada la información complementaria, dar click en la opción "crear", como se muestra a continuación.
 
-
-5. Para otros elementos, se deberá buscar el ícono señalado a continuación para la creación algún elemento. 
-
-![image](https://github.com/fernandomoraangel/simr/assets/147215781/06c22ddf-34fa-4b60-8568-e06f18f6c363)![image](https://github.com/fernandomoraangel/simr/assets/147215781/f5af35d2-f21d-4373-8c12-3570bbd3e7e0)
-
+![image](https://github.com/fernandomoraangel/simr/assets/147215781/e2a799fd-adec-4282-9574-97e069ceca95)
+ 
 6. Luego de realizar el paso anterior, se visualizará la información creada con las opciones de editar dicha información o eliminarla.
 
-![image](https://github.com/fernandomoraangel/simr/assets/147215781/f5af35d2-f21d-4373-8c12-3570bbd3e7e0)
+![image](https://github.com/fernandomoraangel/simr/assets/147215781/7b8e7249-861a-471a-a172-6588b11b4df9)
 
-7. Para eliminar el elemento, seleccionar la opción "confirmar", o en el caso contrario, "cancelar".
+7. Si se quiere modificar la información, seleccionar el ícono del lápiz, de lo contrario, dar click en la "X".
 
-![image](https://github.com/fernandomoraangel/simr/assets/147215781/1299576a-6cf9-41e0-8e8e-873f7b2e2e1a)
+![image](https://github.com/fernandomoraangel/simr/assets/147215781/add8bcd2-a97f-4145-b92e-14d38c2ed019)
 
-8. Una vez eliminado el elemento, aparecerá el siguiente aviso confirmando la acción.  
+8. Para eliminar el registro, seleccionar la opción confirmar, o de lo contrario, la opción "cancelar".
 
-![image](https://github.com/fernandomoraangel/simr/assets/147215781/19d88f3d-8e46-487d-937e-c45706635471)
+![image](https://github.com/fernandomoraangel/simr/assets/147215781/e3fad6b7-40f0-410d-b6bb-15049309e883)
 
+9. Una vez eliminado el registro, aparecerá el siguiente aviso.
 
-
-
-
-
-
-
+![image](https://github.com/fernandomoraangel/simr/assets/147215781/6e8fa0b2-7e55-4f30-bfd6-a62714e6ea6f)
+ 
 ## Visualización de lista de registros.
 ## Visualización de un registro.
 ## Edición de registros.
