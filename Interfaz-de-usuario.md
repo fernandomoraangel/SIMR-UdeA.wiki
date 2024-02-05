@@ -43,6 +43,11 @@
 
 ![image](https://github.com/fernandomoraangel/simr/assets/147215781/406ecd96-5fec-49f0-b84e-8bc979aca60d)
 
+8. Este ícono despliega pestañas en las que se puede agregar información complementaria, por ejemplo, el nombre y el rol que cumple un actor dentro de un proyecto determinado.  
+
+![image](https://github.com/fernandomoraangel/simr/assets/147215781/06c22ddf-34fa-4b60-8568-e06f18f6c363)
+
+
 
 
 
