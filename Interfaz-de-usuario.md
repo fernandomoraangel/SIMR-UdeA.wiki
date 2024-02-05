@@ -26,7 +26,7 @@
 
 5. Luego de realizar el paso anterior, se visualizará la información creada con las opciones de editar dicha información o eliminarla.
 
-![image](https://github.com/fernandomoraangel/simr/assets/147215781/1299576a-6cf9-41e0-8e8e-873f7b2e2e1a)
+ ![image](https://github.com/fernandomoraangel/simr/assets/147215781/1299576a-6cf9-41e0-8e8e-873f7b2e2e1a)
 
 6. Para eliminar el elemento, seleccionar la opción "confirmar", o en el caso contrario, "cancelar".
 ![image](https://github.com/fernandomoraangel/simr/assets/147215781/19d88f3d-8e46-487d-937e-c45706635471)
