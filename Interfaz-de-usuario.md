@@ -30,7 +30,7 @@
 6. Para eliminar el elemento, seleccionar la opción "confirmar", o en el caso contrario, "cancelar".
 ![image](https://github.com/fernandomoraangel/simr/assets/147215781/19d88f3d-8e46-487d-937e-c45706635471)
 
-7. Una vez eliminado el elemento, aparecerá de la siguiente manera.
+7. Una vez eliminado el elemento, aparecerá el siguiente aviso confirmando la acción.
 ![image](https://github.com/fernandomoraangel/simr/assets/147215781/406ecd96-5fec-49f0-b84e-8bc979aca60d)
 
 
