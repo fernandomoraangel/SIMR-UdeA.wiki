@@ -42,6 +42,7 @@
 7. Una vez eliminado el elemento, aparecerá el siguiente aviso confirmando la acción.
 
 ![image](https://github.com/fernandomoraangel/simr/assets/147215781/406ecd96-5fec-49f0-b84e-8bc979aca60d)
+
 ![image](https://github.com/fernandomoraangel/simr/assets/147215781/7add86b2-74d4-4a35-b77a-a9ee853871b8)
 
 
