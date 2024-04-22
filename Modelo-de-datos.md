@@ -3,7 +3,7 @@
 ### Obra
 Elemento abstracto que hace referencia al resultado de un trabajo creativo que constituye una unidad en si mismo.
 #### Título: (IASA)
-El título propio es el nombre principal de un documento incluyendo cualquier título alternativo, pero excluyendo los títulos paralelos y el subtítulo y/o la información complementario sobre el título.
+El título propio es el nombre principal de un documento incluyendo cualquier título alternativo, pero excluyendo los títulos paralelos y el subtítulo y/o la información complementaria sobre el título.
   
 **Transcripción:** (IASA) El título propio se transcribirá exactamente como aparezca en la fuente principal de información, incluyendo acentos, signos diacríticos y erratas, aunque sin atenerse necesariamente a su forma  de puntuación o de utilización de mayúsculas.
   
